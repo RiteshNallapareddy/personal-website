@@ -69,12 +69,16 @@ export const skills = [
 ]
 
 export const posts = [
-  {
-    date: 'Soon',
-    title: 'How a card tap works, from terminal to settlement',
-    summary: 'Authorization, clearing and settlement in plain language. One short post a week, starting here.',
-    href: null,
-  },
+  { date: 'Nov 2026', title: 'Finishing the Niagara Falls Marathon on a bad foot', href: 'https://www.linkedin.com/feed/update/urn:li:activity:7525646861542752256/' },
+  { date: 'Oct 2026', title: 'Speaking on the ESSCO 101 panel', href: 'https://www.linkedin.com/feed/update/urn:li:activity:7516236155550433281/' },
+  { date: 'Oct 2026', title: 'Lessons from the Young Professionals Leadership Summit', href: 'https://www.linkedin.com/feed/update/urn:li:activity:7513263958544347136/' },
+  { date: 'Sep 2026', title: 'MCing Academic Orientation as FYA Lead', href: 'https://www.linkedin.com/feed/update/urn:li:activity:7507875953516408833/' },
+  { date: 'Nov 2025', title: 'Second place at the Metropolitan Engineering Competition', href: 'https://www.linkedin.com/feed/update/urn:li:activity:7400684072143831040/' },
+  { date: 'Sep 2025', title: 'My summer as a First-Year Ambassador', href: 'https://www.linkedin.com/feed/update/urn:li:activity:7368817031586013186/' },
+  { date: 'May 2025', title: 'IEEE Computer Society wins Student Group of the Year', href: 'https://www.linkedin.com/feed/update/urn:li:activity:7329284815025803264/' },
+  { date: 'Nov 2024', title: 'Building a hydraulic lift bridge at MEC 2024', href: 'https://www.linkedin.com/feed/update/urn:li:ugcPost:7264865787914375168/' },
+  { date: 'Sep 2024', title: 'A workshop on retrieval-augmented generation', href: 'https://www.linkedin.com/feed/update/urn:li:activity:7243723355185442816/' },
+  { date: 'Sep 2024', title: 'Headstarter Toronto with software engineers', href: 'https://www.linkedin.com/feed/update/urn:li:activity:7238711111435378688/' },
 ]
 
 export const links = {
