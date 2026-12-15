@@ -1,6 +1,7 @@
 import financeShot from './assets/finance-tracker.png'
 import muesLogo from './assets/logo-mues.png'
 import esscoPhoto from './assets/essco.jpg'
+import olPhoto from './assets/orientation.jpg'
 import vpCorpsPhoto from './assets/vp-corps.jpg'
 import fyaPhoto from './assets/fya-lead.jpg'
 
@@ -55,7 +56,8 @@ export const experience = [
   {
     period: 'May 2025 to now',
     role: 'Orientation Leader',
-    logo: muesLogo,
+    logo: olPhoto,
+    photo: true,
     org: 'Metropolitan Undergraduate Engineering Society (MUES)',
   },
   {
