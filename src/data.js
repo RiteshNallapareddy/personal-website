@@ -54,7 +54,7 @@ export const experience = [
   },
   {
     period: 'May 2025 to now',
-    role: 'Orientation Leader',
+    role: 'Orientation Leader Captain',
     logo: olPhoto,
     photo: true,
     org: 'Metropolitan Undergraduate Engineering Society (MUES)',
