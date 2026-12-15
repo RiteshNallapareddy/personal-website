@@ -53,7 +53,7 @@ function Experience() {
     <div className="zig">
       {experience.map((e) => (
         <article className="zig-row" key={e.role + e.period}>
-          <div className="zig-img">
+          <div className={e.photo ? 'zig-img photo' : 'zig-img'}>
             {e.logo ? <img className={e.invert ? 'dark-invert' : undefined} src={e.logo} alt="" /> : <span className="zig-mark mono">{e.mark}</span>}
           </div>
           <div className="zig-text">
