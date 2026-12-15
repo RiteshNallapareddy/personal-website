@@ -143,3 +143,6 @@ button { font: inherit; color: inherit; }
   .zig-row:nth-child(even) .zig-text { text-align: left; }
   .zig-img { flex-basis: auto; width: 100%; height: 110px; }
 }
+
+.zig-img.photo { padding: 0; overflow: hidden; }
+.zig-img.photo img { max-width: none; max-height: none; width: 100%; height: 100%; object-fit: cover; }

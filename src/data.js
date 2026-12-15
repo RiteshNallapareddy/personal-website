@@ -1,6 +1,7 @@
 import financeShot from './assets/finance-tracker.png'
 import tmuLogo from './assets/logo-tmu.png'
 import muesLogo from './assets/logo-mues.png'
+import vpCorpsPhoto from './assets/vp-corps.jpg'
 import fyeoLogo from './assets/logo-fyeo.png'
 
 export const projects = [
@@ -51,7 +52,8 @@ export const experience = [
   {
     period: 'May 2026 to now',
     role: 'Vice President of Corporate Relations',
-    logo: muesLogo,
+    logo: vpCorpsPhoto,
+    photo: true,
     org: 'Metropolitan Undergraduate Engineering Society (MUES)',
     description: 'Lead corporate sponsorship strategy and outreach to 17+ companies, and built a 217-company sponsor prospect database.',
   },
