@@ -16,8 +16,8 @@ const Icon = ({ name }) => {
 
 const Chip = ({ logo, href, invert, children }) => (
   <a className="chip" href={href} target="_blank" rel="noreferrer">
-    <span className="chip-tile"><img className={invert ? "chip-logo dark-invert" : "chip-logo"} src={logo} alt="" /></span>
     {children}
+    <span className="chip-tile"><img className={invert ? "chip-logo dark-invert" : "chip-logo"} src={logo} alt="" /></span>
   </a>
 )
 
