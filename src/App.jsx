@@ -14,9 +14,9 @@ const Icon = ({ name }) => {
   return <svg {...p}><path d="M21 12.800A9 9 0 1 1 11.200 3a7 7 0 0 0 9.800 9.800z" /></svg>
 }
 
-const Chip = ({ logo, href, children }) => (
+const Chip = ({ logo, href, invert, children }) => (
   <a className="chip" href={href} target="_blank" rel="noreferrer">
-    <span className="chip-tile"><img className="chip-logo" src={logo} alt="" /></span>
+    <span className="chip-tile"><img className={invert ? "chip-logo dark-invert" : "chip-logo"} src={logo} alt="" /></span>
     {children}
   </a>
 )
@@ -153,7 +153,7 @@ function App() {
             <ul className="about mono">
               <li>computer engineering student at <Chip logo={tmuLogo} href="https://www.torontomu.ca/">TMU</Chip></li>
               <li>vp corporate relations @ <Chip logo={muesLogo} href="https://mues.ca/">MUES</Chip></li>
-              <li>first year ambassador lead @ <Chip logo={fyeoLogo} href="https://www.torontomu.ca/first-year-engineering-office/">FYEO</Chip></li>
+              <li>first year ambassador lead @ <Chip logo={fyeoLogo} invert href="https://www.torontomu.ca/first-year-engineering-office/">FYEO</Chip></li>
             </ul>
             <div className="did mono">
               <div className="did-label">some stuff i did:</div>
