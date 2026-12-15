@@ -156,7 +156,7 @@ function App() {
               <li>first year ambassador lead @ <Chip logo={fyeoLogo} invert href="https://www.torontomu.ca/first-year-engineering-office/">FYEO</Chip></li>
             </ul>
             <div className="did mono">
-              <div className="did-label">some stuff i did:</div>
+              <div className="did-label">stuff i've done:</div>
               <ul className="about">
                 {highlights.map((h) => <li key={h}>{h}</li>)}
               </ul>
