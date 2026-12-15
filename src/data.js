@@ -2,7 +2,7 @@ import financeShot from './assets/finance-tracker.png'
 import tmuLogo from './assets/logo-tmu.png'
 import muesLogo from './assets/logo-mues.png'
 import vpCorpsPhoto from './assets/vp-corps.jpg'
-import fyeoLogo from './assets/logo-fyeo.png'
+import fyaPhoto from './assets/fya-lead.jpg'
 
 export const projects = [
   {
@@ -38,7 +38,8 @@ export const experience = [
   {
     period: 'May 2026 to now',
     role: 'First Year Ambassador Lead',
-    logo: fyeoLogo, invert: true,
+    logo: fyaPhoto,
+    photo: true,
     org: 'TMU First-Year Engineering Office (FYEO)',
     description: 'Lead 38 upper-year ambassadors, run pre-orientation programs and delivered the Academic Orientation keynote to 1,000+ students.',
   },
