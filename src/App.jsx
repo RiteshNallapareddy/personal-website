@@ -1,5 +1,8 @@
 import { useEffect, useState } from 'react'
 import './App.css'
+import tmuLogo from './assets/logo-tmu.png'
+import muesLogo from './assets/logo-mues.png'
+import fyeoLogo from './assets/logo-fyeo.png'
 import { projects, experience, skills, posts, links, highlights } from './data.js'
 
 const Icon = ({ name }) => {
@@ -11,19 +14,12 @@ const Icon = ({ name }) => {
   return <svg {...p}><path d="M21 12.800A9 9 0 1 1 11.200 3a7 7 0 0 0 9.800 9.800z" /></svg>
 }
 
-const Chip = ({ mark, href, domain, children }) => {
-  const [failed, setFailed] = useState(false)
-  return (
-    <a className="chip" href={href} target="_blank" rel="noreferrer">
-      {failed ? (
-        <span className="chip-mark" aria-hidden="true">{mark}</span>
-      ) : (
-        <img className="chip-logo" src={`https://www.google.com/s2/favicons?domain=${domain}&sz=64`} alt="" width="18" height="18" onError={() => setFailed(true)} />
-      )}
-      {children}
-    </a>
-  )
-}
+const Chip = ({ logo, href, children }) => (
+  <a className="chip" href={href} target="_blank" rel="noreferrer">
+    <span className="chip-tile"><img className="chip-logo" src={logo} alt="" /></span>
+    {children}
+  </a>
+)
 
 const menu = [
   { id: 'work', title: 'Projects', note: `${projects.length} projects` },
@@ -154,9 +150,9 @@ function App() {
           <section className="hero">
             <h1>Ritesh Nallapareddy</h1>
             <ul className="about mono">
-              <li>computer engineering student at <Chip mark="T" href="https://www.torontomu.ca/" domain="torontomu.ca">TMU</Chip></li>
-              <li>vp corporate relations @ <Chip mark="M" href="https://mues.ca/" domain="mues.ca">MUES</Chip></li>
-              <li>first year ambassador lead @ <Chip mark="F" href="https://www.torontomu.ca/first-year-engineering-office/" domain="torontomu.ca">FYEO</Chip></li>
+              <li>computer engineering student at <Chip logo={tmuLogo} href="https://www.torontomu.ca/">TMU</Chip></li>
+              <li>vp corporate relations @ <Chip logo={muesLogo} href="https://mues.ca/">MUES</Chip></li>
+              <li>first year ambassador lead @ <Chip logo={fyeoLogo} href="https://www.torontomu.ca/first-year-engineering-office/">FYEO</Chip></li>
             </ul>
             <div className="did mono">
               <div className="did-label">some stuff i did:</div>
