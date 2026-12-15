@@ -1,4 +1,7 @@
 import financeShot from './assets/finance-tracker.png'
+import tmuLogo from './assets/logo-tmu.png'
+import muesLogo from './assets/logo-mues.png'
+import fyeoLogo from './assets/logo-fyeo.png'
 
 export const projects = [
   {
@@ -27,59 +30,69 @@ export const experience = [
   {
     period: 'Sept 2026 to now',
     role: 'Project Manager, CEN100 Introduction to Engineering',
+    logo: tmuLogo,
     org: 'TMU Faculty of Engineering and Architectural Science',
     description: 'Lead weekly tutorials for 30 first-year students across 3 sections, guiding team engineering design projects.',
   },
   {
     period: 'May 2026 to now',
     role: 'First Year Ambassador Lead',
+    logo: fyeoLogo, invert: true,
     org: 'TMU First-Year Engineering Office (FYEO)',
     description: 'Lead 38 upper-year ambassadors, run pre-orientation programs and delivered the Academic Orientation keynote to 1,000+ students.',
   },
   {
     period: 'May 2026 to now',
     role: 'Outreach Commissioner',
+    mark: 'ESSCO',
     org: "Engineering Student Societies' Council of Ontario (ESSCO)",
     description: 'Create platforms for engineering students.',
   },
   {
     period: 'May 2026 to now',
     role: 'Vice President of Corporate Relations',
+    logo: muesLogo,
     org: 'Metropolitan Undergraduate Engineering Society (MUES)',
     description: 'Lead corporate sponsorship strategy and outreach to 17+ companies, and built a 217-company sponsor prospect database.',
   },
   {
     period: 'May 2025 to now',
     role: 'Orientation Leader',
+    logo: muesLogo,
     org: 'Metropolitan Undergraduate Engineering Society (MUES)',
   },
   {
     period: 'Nov 2025 to now',
     role: 'Peer Mentor',
+    mark: 'TMP',
     org: 'Tri-Mentoring Program',
     description: 'Mentor 8 to 12 first-year engineering students through the academic and social transition to university.',
   },
   {
     period: 'Nov 2024 to Apr 2026',
     role: 'Director of Technology, then Vice President of Technology',
+    mark: 'GDG',
     org: 'Google Developer Groups on Campus TMU',
     description: 'Ran coding and web development workshops for 150+ participants.',
   },
   {
     period: 'May 2025 to Apr 2026',
     role: 'Vice President of Professional Development',
+    mark: 'ECES',
     org: 'ECESTORMS',
     description: 'Planned 5+ professional development events per semester, partnering with faculty, industry and alumni.',
   },
   {
     period: 'May 2025 to Apr 2026',
     role: 'First Year Ambassador',
+    logo: tmuLogo,
     org: 'TMU Faculty of Engineering and Architectural Science',
     description: 'Represented the faculty in outreach and helped plan events for first-year audiences of 80 to 120 students.',
   },
   {
     period: 'Oct 2024 to Apr 2025',
     role: 'First Year Representative, External Affairs',
+    mark: 'IEEE',
     org: 'IEEE Computer Society Toronto Metropolitan Chapter',
   },
 ]

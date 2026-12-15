@@ -50,11 +50,14 @@ function Work() {
 
 function Experience() {
   return (
-    <div className="rows">
+    <div className="zig">
       {experience.map((e) => (
-        <article className="row" key={e.role + e.period}>
-          <div className="row-index mono">{e.period}</div>
-          <div className="row-main">
+        <article className="zig-row" key={e.role + e.period}>
+          <div className="zig-img">
+            {e.logo ? <img className={e.invert ? 'dark-invert' : undefined} src={e.logo} alt="" /> : <span className="zig-mark mono">{e.mark}</span>}
+          </div>
+          <div className="zig-text">
+            <div className="zig-period mono">{e.period}</div>
             <div className="row-title small">{e.role}</div>
             <div className="org">{e.org}</div>
             {e.description ? <p className="row-desc">{e.description}</p> : null}
