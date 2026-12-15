@@ -1,5 +1,6 @@
 import financeShot from './assets/finance-tracker.png'
 import muesLogo from './assets/logo-mues.png'
+import esscoPhoto from './assets/essco.jpg'
 import vpCorpsPhoto from './assets/vp-corps.jpg'
 import fyaPhoto from './assets/fya-lead.jpg'
 
@@ -38,7 +39,8 @@ export const experience = [
   {
     period: 'May 2026 to now',
     role: 'Outreach Commissioner',
-    mark: 'ESSCO',
+    logo: esscoPhoto,
+    photo: true,
     org: "Engineering Student Societies' Council of Ontario (ESSCO)",
     description: 'Create platforms for engineering students.',
   },
