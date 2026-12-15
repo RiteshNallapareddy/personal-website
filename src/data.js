@@ -1,5 +1,4 @@
 import financeShot from './assets/finance-tracker.png'
-import muesLogo from './assets/logo-mues.png'
 import esscoPhoto from './assets/essco.jpg'
 import olPhoto from './assets/orientation.jpg'
 import vpCorpsPhoto from './assets/vp-corps.jpg'
@@ -35,7 +34,7 @@ export const experience = [
     logo: fyaPhoto,
     photo: true,
     org: 'TMU First-Year Engineering Office (FYEO)',
-    description: 'Lead 38 upper-year ambassadors, run pre-orientation programs and delivered the Academic Orientation keynote to 1,000+ students.',
+    notes: ['Lead 38 upper-year ambassadors', 'Run pre-orientation programs', 'Academic Orientation keynote to 1,000+ students'],
   },
   {
     period: 'May 2026 to now',
@@ -43,7 +42,7 @@ export const experience = [
     logo: esscoPhoto,
     photo: true,
     org: "Engineering Student Societies' Council of Ontario (ESSCO)",
-    description: 'Create platforms for engineering students.',
+    notes: ['Create platforms for engineering students'],
   },
   {
     period: 'May 2026 to now',
@@ -51,7 +50,7 @@ export const experience = [
     logo: vpCorpsPhoto,
     photo: true,
     org: 'Metropolitan Undergraduate Engineering Society (MUES)',
-    description: 'Lead corporate sponsorship strategy and outreach to 17+ companies, and built a 217-company sponsor prospect database.',
+    notes: ['Lead sponsorship strategy and outreach to 17+ companies', 'Built a 217-company prospect database'],
   },
   {
     period: 'May 2025 to now',
@@ -59,13 +58,6 @@ export const experience = [
     logo: olPhoto,
     photo: true,
     org: 'Metropolitan Undergraduate Engineering Society (MUES)',
-  },
-  {
-    period: 'May 2025 to Apr 2026',
-    role: 'Vice President of Professional Development',
-    mark: 'ECES',
-    org: 'ECESTORMS',
-    description: 'Planned 5+ professional development events per semester, partnering with faculty, industry and alumni.',
   },
 
 ]

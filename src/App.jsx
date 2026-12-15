@@ -57,10 +57,9 @@ function Experience() {
             {e.logo ? <img className={e.invert ? 'dark-invert' : undefined} src={e.logo} alt="" /> : <span className="zig-mark mono">{e.mark}</span>}
           </div>
           <div className="zig-text">
-            <div className="zig-period mono">{e.period}</div>
             <div className="row-title small">{e.role}</div>
             <div className="org">{e.org}</div>
-            {e.description ? <p className="row-desc">{e.description}</p> : null}
+            {e.notes ? <ul className="zig-notes">{e.notes.map((n) => <li key={n}>{n}</li>)}</ul> : null}
           </div>
         </article>
       ))}
