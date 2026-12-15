@@ -137,18 +137,15 @@ button { font: inherit; color: inherit; }
 .zig-mark { font-size: 40px; letter-spacing: 0.06em; color: var(--muted); }
 .zig-text { flex: 1; min-width: 0; }
 .zig-period { font-size: 12px; color: var(--muted); margin-bottom: 8px; }
-.zig-row:nth-child(even) .zig-text { text-align: right; }
 @media (max-width: 899px) {
   .zig-row, .zig-row:nth-child(even) { flex-direction: column; align-items: flex-start; gap: 16px; }
-  .zig-row:nth-child(even) .zig-text { text-align: left; }
   .zig-img { flex-basis: auto; width: 100%; height: 110px; }
 }
 
 .zig-img.photo { padding: 0; overflow: hidden; }
 .zig-img.photo img { max-width: none; max-height: none; width: 100%; height: 100%; object-fit: cover; object-position: 50% 55%; }
 
-.zig-notes { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 4px; font-size: clamp(15px, 1.25vw, 17px); line-height: 1.5; color: var(--body); }
-.zig-notes li::before { content: '•'; color: var(--muted); margin-right: 8px; }
-.zig-row:nth-child(even) .zig-notes li::before { content: none; }
-.zig-row:nth-child(even) .zig-notes li::after { content: '•'; color: var(--muted); margin-left: 8px; }
+.zig-notes { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: clamp(6px, 1.3vh, 12px); font-size: clamp(13px, 1.1vw, 15.5px); line-height: 1.5; color: var(--body); text-transform: lowercase; text-align: left; }
+.zig-notes li::before { content: '•'; color: var(--muted); margin-right: 10px; }
 .zig-row .org { font-size: 14px; }
+.zig-text { text-align: left; }
