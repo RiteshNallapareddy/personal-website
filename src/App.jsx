@@ -24,6 +24,7 @@ const Chip = ({ logo, href, invert, children }) => (
 const menu = [
   { id: 'work', title: 'Projects', note: `${projects.length} projects` },
   { id: 'experience', title: 'Involvement', note: `${experience.length} roles` },
+  { id: 'writing', title: 'Posts', note: `${posts.length} posts` },
 ]
 
 function Work() {
@@ -82,15 +83,13 @@ function Skills() {
 
 function Writing() {
   return (
-    <div className="rows">
+    <div className="posts">
       {posts.map((p) => (
-        <article className="row" key={p.title}>
-          <div className="row-index mono">{p.date}</div>
-          <div className="row-main">
-            <div className="row-title small">{p.href ? <a href={p.href}>{p.title}</a> : p.title}</div>
-            <p className="row-desc plain">{p.summary}</p>
-          </div>
-        </article>
+        <a className="post" key={p.href} href={p.href} target="_blank" rel="noreferrer">
+          <span className="post-date mono">{p.date}</span>
+          <span className="post-title">{p.title}</span>
+          <span className="post-arrow">↗</span>
+        </a>
       ))}
     </div>
   )
