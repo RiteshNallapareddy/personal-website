@@ -119,3 +119,7 @@ button { font: inherit; color: inherit; }
 .chip:hover { background: var(--line); color: var(--ink); }
 .chip-tile { display: inline-grid; place-items: center; height: 34px; padding: 3px 6px; background: #fff; border-radius: 5px; border: 1px solid var(--line); }
 .chip-logo { display: block; height: 28px; width: auto; max-width: 72px; object-fit: contain; }
+
+.about-me { margin-top: clamp(14px, 3vh, 26px); }
+.about-me .did-label { margin-bottom: 0; }
+.about-me + .about { margin-top: clamp(8px, 1.6vh, 14px); }

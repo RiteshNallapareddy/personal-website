@@ -149,6 +149,9 @@ function App() {
         <main className="landing">
           <section className="hero">
             <h1>Ritesh Nallapareddy</h1>
+            <div className="did about-me mono">
+              <div className="did-label">about me:</div>
+            </div>
             <ul className="about mono">
               <li>computer engineering student at <Chip logo={tmuLogo} href="https://www.torontomu.ca/">TMU</Chip></li>
               <li>vp corporate relations @ <Chip logo={muesLogo} href="https://mues.ca/">MUES</Chip></li>
