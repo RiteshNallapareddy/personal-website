@@ -1,25 +1,178 @@
-// Portfolio App
-import Navbar from './components/Navbar.jsx'
-import Hero from './sections/Hero.jsx'
-import About from './sections/About.jsx'
-import Skills from './sections/Skills.jsx'
-import Projects from './sections/Projects.jsx'
-import Experiences from './sections/Experience.jsx'
-import Contact from './sections/Contact.jsx'
-import Footer from './components/Footer.jsx'
-import ScrollReveal from './components/ScrollReveal.jsx'
+import { useEffect, useState } from 'react'
+import './App.css'
+import { projects, experience, skills, posts, links, highlights } from './data.js'
+
+const Icon = ({ name }) => {
+  const p = { width: 18, height: 18, viewBox: '0 0 24 24', fill: 'none', stroke: 'currentColor', strokeWidth: 1.7, strokeLinecap: 'round', strokeLinejoin: 'round', 'aria-hidden': true }
+  if (name === 'email') return <svg {...p}><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m3.5 6.5 8.5 6.5 8.5-6.5" /></svg>
+  if (name === 'linkedin') return <svg {...p}><rect x="3" y="3" width="18" height="18" rx="3" /><path d="M8 11v5M8 8v.01M12 16v-5M12 13c0-1.5 1-2 2-2s2 .7 2 2v3" /></svg>
+  if (name === 'github') return <svg {...p}><path d="M9 19c-4 1.3-4-2-6-2.5M15 21v-3.5c0-1 .1-1.4-.5-2 2.800-.3 5.500-1.400 5.500-6a4.600 4.600 0 0 0-1.300-3.200 4.200 4.200 0 0 0-.1-3.200s-1.100-.3-3.500 1.300a12 12 0 0 0-6.200 0C6.500 2.800 5.400 3.100 5.400 3.100a4.200 4.200 0 0 0-.1 3.200A4.600 4.600 0 0 0 4 9.500c0 4.600 2.700 5.700 5.500 6-.6.600-.6 1.200-.5 2V21" /></svg>
+  if (name === 'sun') return <svg {...p}><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.900 4.900l1.400 1.400M17.700 17.700l1.400 1.400M2 12h2M20 12h2M4.900 19.100l1.400-1.400M17.700 6.300l1.400-1.400" /></svg>
+  return <svg {...p}><path d="M21 12.800A9 9 0 1 1 11.200 3a7 7 0 0 0 9.800 9.800z" /></svg>
+}
+
+const Chip = ({ mark, href, domain, children }) => {
+  const [failed, setFailed] = useState(false)
+  return (
+    <a className="chip" href={href} target="_blank" rel="noreferrer">
+      {failed ? (
+        <span className="chip-mark" aria-hidden="true">{mark}</span>
+      ) : (
+        <img className="chip-logo" src={`https://www.google.com/s2/favicons?domain=${domain}&sz=64`} alt="" width="18" height="18" onError={() => setFailed(true)} />
+      )}
+      {children}
+    </a>
+  )
+}
+
+const menu = [
+  { id: 'work', title: 'Projects', note: `${projects.length} projects` },
+  { id: 'experience', title: 'Involvement', note: `${experience.length} roles` },
+  { id: 'skills', title: 'Skills', note: 'Languages, frameworks, tools' },
+  { id: 'writing', title: 'Writing', note: 'First post soon' },
+]
+
+function Work() {
+  return (
+    <div className="grid">
+      {projects.map((p) => {
+        const main = p.links[0]
+        return (
+          <a className="card" key={p.title} href={main.href} target="_blank" rel="noreferrer">
+            <div className="card-img">
+              {p.image ? <img src={p.image} alt={`${p.title} screenshot`} loading="lazy" /> : <span className="card-ph mono">{p.tech}</span>}
+            </div>
+            <div className="card-bar">
+              <span className="card-title">{p.title} ↗</span>
+              <span className="card-year mono">{p.year}</span>
+            </div>
+            <p className="card-desc">{p.description}</p>
+          </a>
+        )
+      })}
+    </div>
+  )
+}
+
+function Experience() {
+  return (
+    <div className="rows">
+      {experience.map((e) => (
+        <article className="row" key={e.role + e.period}>
+          <div className="row-index mono">{e.period}</div>
+          <div className="row-main">
+            <div className="row-title small">{e.role}</div>
+            <div className="org">{e.org}</div>
+            {e.description ? <p className="row-desc">{e.description}</p> : null}
+          </div>
+        </article>
+      ))}
+    </div>
+  )
+}
+
+function Skills() {
+  return (
+    <div className="rows">
+      {skills.map((s) => (
+        <div className="row" key={s.label}>
+          <div className="row-index mono">{s.label}</div>
+          <div className="row-main"><p className="row-desc plain">{s.items}</p></div>
+        </div>
+      ))}
+    </div>
+  )
+}
+
+function Writing() {
+  return (
+    <div className="rows">
+      {posts.map((p) => (
+        <article className="row" key={p.title}>
+          <div className="row-index mono">{p.date}</div>
+          <div className="row-main">
+            <div className="row-title small">{p.href ? <a href={p.href}>{p.title}</a> : p.title}</div>
+            <p className="row-desc plain">{p.summary}</p>
+          </div>
+        </article>
+      ))}
+    </div>
+  )
+}
+
+const panels = { work: Work, experience: Experience, skills: Skills, writing: Writing }
 
 function App() {
+  const fromHash = () => {
+    const h = window.location.hash.replace('#', '')
+    return menu.some((m) => m.id === h) ? h : null
+  }
+  const [open, setOpen] = useState(fromHash)
+  const [theme, setTheme] = useState(() => {
+    try { return localStorage.getItem('theme') || 'light' } catch { return 'light' }
+  })
+  useEffect(() => {
+    document.documentElement.dataset.theme = theme
+    try { localStorage.setItem('theme', theme) } catch { /* storage unavailable */ }
+  }, [theme])
+
+  const show = (id) => { window.history.pushState(null, '', `#${id}`); setOpen(id) }
+  const close = () => { window.history.pushState(null, '', window.location.pathname); setOpen(null) }
+
+  useEffect(() => {
+    const onHash = () => setOpen(fromHash())
+    const onKey = (e) => { if (e.key === 'Escape') close() }
+    window.addEventListener('hashchange', onHash)
+    window.addEventListener('keydown', onKey)
+    return () => {
+      window.removeEventListener('hashchange', onHash)
+      window.removeEventListener('keydown', onKey)
+    }
+  }, [])
+
+  const Panel = open ? panels[open] : null
+  const tabs = [{ id: null, title: 'about' }, ...menu.map((m) => ({ id: m.id, title: m.title.toLowerCase() }))]
+
   return (
-    <div>
-      <Navbar />
-      <Hero />
-      <ScrollReveal><About /></ScrollReveal>
-      <ScrollReveal><Skills /></ScrollReveal>
-      <ScrollReveal><Projects /></ScrollReveal>
-      <ScrollReveal><Experiences /></ScrollReveal>
-      <ScrollReveal><Contact /></ScrollReveal>
-      <Footer />
+    <div className="page">
+      <header className="topbar">
+        <nav className="topbar-nav" aria-label="Contact links">
+          <a className="icon-link" href={links.email} aria-label="Email" title="Email"><Icon name="email" /></a>
+          <a className="icon-link" href={links.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn" title="LinkedIn"><Icon name="linkedin" /></a>
+          <a className="icon-link" href={links.github} target="_blank" rel="noreferrer" aria-label="GitHub" title="GitHub"><Icon name="github" /></a>
+          <button className="icon-link theme-toggle" onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')} aria-label={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'} title="Toggle theme"><Icon name={theme === 'dark' ? 'sun' : 'moon'} /></button>
+        </nav>
+      </header>
+
+      {Panel ? (
+        <main className="view" key={open}>
+          <h1 className="view-title">{menu.find((m) => m.id === open).title}</h1>
+          <Panel />
+        </main>
+      ) : (
+        <main className="landing">
+          <section className="hero">
+            <h1>Ritesh Nallapareddy</h1>
+            <ul className="about mono">
+              <li>computer engineering student at <Chip mark="T" href="https://www.torontomu.ca/" domain="torontomu.ca">TMU</Chip></li>
+              <li>vp corporate relations @ <Chip mark="M" href="https://mues.ca/" domain="mues.ca">MUES</Chip></li>
+              <li>first year ambassador lead @ <Chip mark="F" href="https://www.torontomu.ca/first-year-engineering-office/" domain="torontomu.ca">FYEO</Chip></li>
+            </ul>
+            <div className="did mono">
+              <div className="did-label">some stuff i did:</div>
+              <ul className="about">
+                {highlights.map((h) => <li key={h}>{h}</li>)}
+              </ul>
+            </div>
+          </section>
+        </main>
+      )}
+
+      <nav className="tabs" aria-label="Pages">
+        {tabs.map((t) => (
+          <button key={t.title} className={(open || null) === t.id ? 'tab on' : 'tab'} onClick={() => (t.id ? show(t.id) : close())}>{t.title}</button>
+        ))}
+      </nav>
     </div>
   )
 }
