@@ -132,7 +132,7 @@ button { font: inherit; color: inherit; }
 .zig { max-width: 1100px; margin: 0 auto; }
 .zig-row { display: flex; align-items: center; gap: 40px; padding: 24px 0; border-bottom: 1px solid var(--line); }
 .zig-row:nth-child(even) { flex-direction: row-reverse; }
-.zig-img { flex: 0 0 66%; height: 240px; display: grid; place-items: center; background: var(--chip); border: 1px solid var(--line); border-radius: 8px; padding: 20px; }
+.zig-img { flex: 0 0 46%; height: 360px; display: grid; place-items: center; background: var(--chip); border: 1px solid var(--line); border-radius: 8px; padding: 20px; }
 .zig-img img { max-width: 80%; max-height: 80%; object-fit: contain; display: block; }
 .zig-mark { font-size: 40px; letter-spacing: 0.06em; color: var(--muted); }
 .zig-text { flex: 1; min-width: 0; }
@@ -145,4 +145,4 @@ button { font: inherit; color: inherit; }
 }
 
 .zig-img.photo { padding: 0; overflow: hidden; }
-.zig-img.photo img { max-width: none; max-height: none; width: 100%; height: 100%; object-fit: cover; object-position: 50% 62%; }
+.zig-img.photo img { max-width: none; max-height: none; width: 100%; height: 100%; object-fit: cover; object-position: 47% 50%; }
