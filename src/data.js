@@ -38,19 +38,19 @@ export const experience = [
   },
   {
     period: 'May 2026 to now',
-    role: 'Outreach Commissioner',
-    logo: esscoPhoto,
-    photo: true,
-    org: "Engineering Student Societies' Council of Ontario (ESSCO)",
-    notes: ['Create platforms for engineering students'],
-  },
-  {
-    period: 'May 2026 to now',
     role: 'Vice President of Corporate Relations',
     logo: vpCorpsPhoto,
     photo: true,
     org: 'Metropolitan Undergraduate Engineering Society (MUES)',
     notes: ['Lead sponsorship strategy and outreach to 17+ companies', 'Built a 217-company prospect database'],
+  },
+  {
+    period: 'May 2026 to now',
+    role: 'Outreach Commissioner',
+    logo: esscoPhoto,
+    photo: true,
+    org: "Engineering Student Societies' Council of Ontario (ESSCO)",
+    notes: ['Create platforms for engineering students'],
   },
   {
     period: 'May 2025 to now',
