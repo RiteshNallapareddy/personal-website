@@ -24,8 +24,6 @@ const Chip = ({ logo, href, children }) => (
 const menu = [
   { id: 'work', title: 'Projects', note: `${projects.length} projects` },
   { id: 'experience', title: 'Involvement', note: `${experience.length} roles` },
-  { id: 'skills', title: 'Skills', note: 'Languages, frameworks, tools' },
-  { id: 'writing', title: 'Writing', note: 'First post soon' },
 ]
 
 function Work() {
