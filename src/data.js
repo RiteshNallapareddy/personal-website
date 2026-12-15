@@ -1,5 +1,4 @@
 import financeShot from './assets/finance-tracker.png'
-import tmuLogo from './assets/logo-tmu.png'
 import muesLogo from './assets/logo-mues.png'
 import vpCorpsPhoto from './assets/vp-corps.jpg'
 import fyaPhoto from './assets/fya-lead.jpg'
@@ -28,13 +27,6 @@ export const projects = [
 ]
 
 export const experience = [
-  {
-    period: 'Sept 2026 to now',
-    role: 'Project Manager, CEN100 Introduction to Engineering',
-    logo: tmuLogo,
-    org: 'TMU Faculty of Engineering and Architectural Science',
-    description: 'Lead weekly tutorials for 30 first-year students across 3 sections, guiding team engineering design projects.',
-  },
   {
     period: 'May 2026 to now',
     role: 'First Year Ambassador Lead',
@@ -65,39 +57,13 @@ export const experience = [
     org: 'Metropolitan Undergraduate Engineering Society (MUES)',
   },
   {
-    period: 'Nov 2025 to now',
-    role: 'Peer Mentor',
-    mark: 'TMP',
-    org: 'Tri-Mentoring Program',
-    description: 'Mentor 8 to 12 first-year engineering students through the academic and social transition to university.',
-  },
-  {
-    period: 'Nov 2024 to Apr 2026',
-    role: 'Director of Technology, then Vice President of Technology',
-    mark: 'GDG',
-    org: 'Google Developer Groups on Campus TMU',
-    description: 'Ran coding and web development workshops for 150+ participants.',
-  },
-  {
     period: 'May 2025 to Apr 2026',
     role: 'Vice President of Professional Development',
     mark: 'ECES',
     org: 'ECESTORMS',
     description: 'Planned 5+ professional development events per semester, partnering with faculty, industry and alumni.',
   },
-  {
-    period: 'May 2025 to Apr 2026',
-    role: 'First Year Ambassador',
-    logo: tmuLogo,
-    org: 'TMU Faculty of Engineering and Architectural Science',
-    description: 'Represented the faculty in outreach and helped plan events for first-year audiences of 80 to 120 students.',
-  },
-  {
-    period: 'Oct 2024 to Apr 2025',
-    role: 'First Year Representative, External Affairs',
-    mark: 'IEEE',
-    org: 'IEEE Computer Society Toronto Metropolitan Chapter',
-  },
+
 ]
 
 export const skills = [
