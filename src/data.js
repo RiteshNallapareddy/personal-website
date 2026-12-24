@@ -35,7 +35,7 @@ export const experience = [
     photo: true,
     org: 'TMU First-Year Engineering Office (FYEO)',
     at: 'first-year engineering office (fyeo)',
-    notes: ['Lead 38 upper-year ambassadors', 'Run pre-orientation programs', 'Academic Orientation keynote to 1,000+ students'],
+    notes: ['Lead the First-Year Ambassador team', 'Run pre-orientation programs like EngTech and EngSports', 'Host the Staff Spotlight interview series', 'Help plan the FYEO co-op conference'],
   },
   {
     period: 'May 2026 to now',
@@ -44,7 +44,7 @@ export const experience = [
     photo: true,
     org: 'Metropolitan Undergraduate Engineering Society (MUES)',
     at: 'metropolitan undergraduate engineering society (mues)',
-    notes: ['Lead sponsorship strategy and outreach to 17+ companies', 'Built a 217-company prospect database'],
+    notes: ['Lead sponsorship outreach and build industry partnerships', 'Run Corps Congress, a monthly sponsorship meeting for student groups', 'Create sponsorship resources and templates for student groups'],
   },
   {
     period: 'May 2026 to now',
