@@ -99,8 +99,6 @@ function Work() {
   )
 }
 
-const orgLogos = { mues: muesLogo, 'first-year engineering office': fyeoLogo }
-
 function Experience() {
   return (
     <div className="archive roles">
@@ -108,13 +106,7 @@ function Experience() {
         <article className="archive-row role" key={e.role + e.period}>
           <img className="role-shot" src={e.logo} alt="" />
           <div className="role-text">
-            <h2>{e.role}</h2>
-            <div className="role-org">
-              at{' '}
-              <a className="org-link" href={e.href} target="_blank" rel="noreferrer">
-                {orgLogos[e.at] && <img className="org-logo" src={orgLogos[e.at]} alt="" />}{e.at}
-              </a>
-            </div>
+            <h2>{e.role} - {e.at}</h2>
             <ul>{e.notes.map((n) => <li key={n}>{n}</li>)}</ul>
           </div>
         </article>
