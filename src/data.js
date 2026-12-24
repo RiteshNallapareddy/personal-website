@@ -93,8 +93,9 @@ export const links = {
 }
 
 export const highlights = [
-  'delivered the Academic Orientation keynote to 1,000+ first-year students',
-  'built a 217-company sponsor prospect database and led outreach to 17+ companies at MUES',
-  'lead 38 upper-year ambassadors as First Year Ambassador Lead',
-  'built a full-stack finance tracker with 10 REST API endpoints and live stock P&L',
+  "mc'd and delivered the keynote at academic orientation",
+  'built pathfinder, a course and team recommender, with the first-year engineering office',
+  'took second place in engineering communication at mec two years running',
+  'ran the niagara falls marathon',
+  'lead sponsorship and industry partnerships for mues',
 ]
