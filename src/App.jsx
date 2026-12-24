@@ -11,8 +11,7 @@ const Icon = ({ name }) => {
   if (name === 'email') return <svg {...p}><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m3.5 6.5 8.5 6.5 8.5-6.5" /></svg>
   if (name === 'linkedin') return <svg {...p}><rect x="3" y="3" width="18" height="18" rx="3" /><path d="M8 11v5M8 8v.01M12 16v-5M12 13c0-1.5 1-2 2-2s2 .7 2 2v3" /></svg>
   if (name === 'github') return <svg {...p}><path d="M9 19c-4 1.3-4-2-6-2.5M15 21v-3.5c0-1 .1-1.4-.5-2 2.800-.3 5.500-1.400 5.500-6a4.600 4.600 0 0 0-1.300-3.200 4.200 4.200 0 0 0-.1-3.200s-1.100-.3-3.500 1.300a12 12 0 0 0-6.200 0C6.500 2.800 5.400 3.100 5.400 3.100a4.200 4.200 0 0 0-.1 3.200A4.600 4.600 0 0 0 4 9.500c0 4.600 2.700 5.700 5.500 6-.6.600-.6 1.200-.5 2V21" /></svg>
-  if (name === 'sun') return <svg {...p}><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.900 4.900l1.400 1.400M17.700 17.700l1.400 1.400M2 12h2M20 12h2M4.900 19.100l1.400-1.400M17.700 6.300l1.400-1.400" /></svg>
-  return <svg {...p}><path d="M21 12.800A9 9 0 1 1 11.200 3a7 7 0 0 0 9.800 9.800z" /></svg>
+  return null
 }
 
 const Org = ({ logo, href, invert, children }) => (
@@ -152,13 +151,6 @@ function App() {
     return menu.some((m) => m.id === h) ? h : null
   }
   const [open, setOpen] = useState(fromHash)
-  const [theme, setTheme] = useState(() => {
-    try { return localStorage.getItem('theme') || 'light' } catch { return 'light' }
-  })
-  useEffect(() => {
-    document.documentElement.dataset.theme = theme
-    try { localStorage.setItem('theme', theme) } catch { /* storage unavailable */ }
-  }, [theme])
 
   const show = (id) => { window.history.pushState(null, '', `#${id}`); setOpen(id) }
   const close = () => { window.history.pushState(null, '', window.location.pathname); setOpen(null) }
@@ -184,7 +176,6 @@ function App() {
           <a className="icon-link" href={links.email} aria-label="Email" title="Email"><Icon name="email" /></a>
           <a className="icon-link" href={links.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn" title="LinkedIn"><Icon name="linkedin" /></a>
           <a className="icon-link" href={links.github} target="_blank" rel="noreferrer" aria-label="GitHub" title="GitHub"><Icon name="github" /></a>
-          <button className="icon-link theme-toggle" onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')} aria-label={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'} title="Toggle theme"><Icon name={theme === 'dark' ? 'sun' : 'moon'} /></button>
         </nav>
       </header>
 
