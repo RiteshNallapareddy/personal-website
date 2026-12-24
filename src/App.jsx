@@ -148,7 +148,7 @@ function Writing() {
 const archive = [
   {
     slug: 'mec-2026',
-    title: 'we came back for first',
+    title: 'running it back',
     when: "fall '26",
     text: 'a year after an all nighter got us second, we came back with a physical model of a community fridge. same plaque, better story.',
     body: [
