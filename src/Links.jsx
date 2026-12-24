@@ -4,8 +4,8 @@ const svg = { viewBox: '0 0 24 24', width: 18, height: 18, fill: 'none', stroke:
 
 const items = [
   {
-    label: 'Instagram (@riteshiscorps)',
-    href: 'https://www.instagram.com/riteshiscorps/',
+    label: 'Instagram',
+    href: 'https://www.instagram.com/riteshnreddy/',
     icon: <svg {...svg}><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><path d="M17 7v.01" /></svg>,
   },
   {
@@ -18,7 +18,7 @@ const items = [
     href: 'https://github.com/RiteshNallapareddy',
     icon: <svg {...svg}><path d="M9 19c-4 1.3-4-2-6-2.5M15 21v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21" /></svg>,
   },
-  { label: 'Personal Website (riteshnallapareddy.vercel.app)', href: '/' },
+  { label: 'Personal Website', href: '/' },
 ]
 
 export default function Links() {
@@ -26,7 +26,7 @@ export default function Links() {
     <main className="links-page">
       <div className="links-photo" role="img" aria-label="Photo placeholder" />
       <h1>ritesh nallapareddy</h1>
-      <p>software engineering at toronto metropolitan university<br />vp corporate relations for mues | first year ambassador lead</p>
+      <p>software engineer at TMU</p>
       <hr />
       <ul>
         {items.map((l) => (
