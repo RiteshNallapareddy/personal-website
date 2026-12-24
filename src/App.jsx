@@ -99,18 +99,21 @@ function Work() {
   )
 }
 
+const shortPeriod = (p) => p.replace(/([A-Z][a-z]{2}) 20(\d\d)/g, "$1 '$2")
+
 function Experience() {
   return (
-    <div className="zig">
+    <div className="archive roles">
       {experience.map((e) => (
-        <article className="zig-row" key={e.role + e.period}>
-          <div className={e.photo ? 'zig-img photo' : 'zig-img'}>
-            {e.logo ? <img className={e.invert ? 'dark-invert' : undefined} src={e.logo} alt="" /> : <span className="zig-mark mono">{e.mark}</span>}
-          </div>
-          <div className="zig-text">
-            <div className="row-title small">{e.role}</div>
-            <div className="org">{e.org}</div>
-            {e.notes ? <ul className="zig-notes">{e.notes.map((n) => <li key={n}>{n}</li>)}</ul> : null}
+        <article className="archive-row role" key={e.role + e.period}>
+          <img className="role-shot" src={e.logo} alt="" />
+          <div className="role-text">
+            <div className="archive-head">
+              <h2>{e.role}</h2>
+              <span className="mono">{shortPeriod(e.period)}</span>
+            </div>
+            <p>{e.org}</p>
+            {e.notes ? <ul>{e.notes.map((n) => <li key={n}>{n}</li>)}</ul> : null}
           </div>
         </article>
       ))}
