@@ -201,7 +201,7 @@ function App() {
               <div className="did-label">about me:</div>
             </div>
             <ul className="about mono">
-              <li>computer engineering student at <Org logo={tmuLogo} href="https://www.torontomu.ca/">toronto metropolitan university</Org></li>
+              <li>software engineering student at <Org logo={tmuLogo} href="https://www.torontomu.ca/">toronto metropolitan university</Org></li>
               <li>vp corporate relations for <Org logo={muesLogo} href="https://mues.ca/">mues</Org></li>
               <li>first year ambassador lead at <Org logo={fyeoLogo} invert href="https://www.torontomu.ca/first-year-engineering-office/">first-year engineering office</Org></li>
             </ul>
@@ -221,7 +221,7 @@ function App() {
           <button key={t.title} className={(open || null) === t.id ? 'tab on' : 'tab'} onClick={() => (t.id ? show(t.id) : close())}>{t.title}</button>
         ))}
       </nav>
-      <footer className="copyright">© Ritesh Nallapareddy</footer>
+      <footer className="copyright">© {new Date().getFullYear()} Ritesh Nallapareddy</footer>
     </div>
   )
 }

@@ -200,4 +200,4 @@ button { font: inherit; color: inherit; }
 @keyframes flicker { 0% { opacity: 0.55; } 6% { opacity: 0; } 52% { opacity: 0.35; } 56% { opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .floor, .floor-tape span, .floor-flicker, .floor-person::after { animation: none; } }
 
-.copyright { padding-bottom: 14px; text-align: center; font-size: 12px; color: var(--muted); }
+.copyright { padding-bottom: 14px; text-align: left; font-size: 12px; color: var(--muted); }
