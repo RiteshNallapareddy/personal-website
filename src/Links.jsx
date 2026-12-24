@@ -24,11 +24,10 @@ const items = [
 export default function Links() {
   return (
     <main className="links-page">
-      <div className="links-photo" role="img" aria-label="Photo placeholder" />
-      <h1>ritesh nallapareddy</h1>
-      <p>software engineer at TMU</p>
-      <hr />
-      <ul>
+      <img className="links-photo" src="/links/avatar.jpg" alt="Ritesh Nallapareddy" width="132" height="132" />
+      <h1>Ritesh Nallapareddy</h1>
+      <p className="mono">software engineer at TMU</p>
+      <ul className="mono">
         {items.map((l) => (
           <li key={l.label}>
             <a href={l.href} {...(l.href.startsWith('http') && { target: '_blank', rel: 'noreferrer' })}>
@@ -37,6 +36,7 @@ export default function Links() {
           </li>
         ))}
       </ul>
+      <footer className="copyright">© {new Date().getFullYear()} Ritesh Nallapareddy</footer>
     </main>
   )
 }
