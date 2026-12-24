@@ -145,22 +145,23 @@ function Writing() {
 }
 
 // Placeholder entries to try out the layout. Not real, do not merge as is.
-// Body text is a sample draft to try out the layout.
+// Draft entry for review before it goes live.
 const archive = [
   {
-    slug: 'mec-2025',
-    title: 'Second place at the Metropolitan Engineering Competition',
-    when: "fall '25",
-    text: 'Competed with Rhakesh Uthayakumar in VIP Communications, designing an AI powered ultrasonic filter that pushes microplastics out of water.',
+    slug: 'mec-2026',
+    title: 'Second place at MEC, two years in a row',
+    when: "fall '26",
+    text: 'Rhakesh Uthayakumar and I came back as VIP Communications and built a physical model of a community refrigeration unit for Toronto.',
     body: [
-      { p: 'This is a sample draft to show how an entry reads. I went into the 20th Metropolitan Engineering Competition with my partner, Rhakesh Uthayakumar, in the VIP Communications category.' },
-      { h: 'The problem' },
-      { p: 'We looked at microplastic contamination in water. The particles are tiny, hard to see and hard to catch without clogging whatever is meant to catch them.' },
-      { h: 'What we designed' },
-      { p: 'Our idea used high frequency ultrasonic transducers to create acoustic fields in a water tank, pushing particles toward polyurethane cartridges that hold on to them. Sensors track how many particles there are, how big they are and how well the system removes them.' },
-      { p: 'An AI model reads that data to predict when a cartridge is full and to plan maintenance.' },
-      { h: 'Competition day' },
-      { p: 'We presented to the judges, took their questions and watched what other teams had built. We finished second.' },
+      { p: 'Last year Rhakesh Uthayakumar and I formed VIP Communications for the Engineering Communication competition at MEC. We pulled an all nighter, put the presentation together in one go and finished second.' },
+      { h: 'The brief' },
+      { p: 'This year the theme was Feeding the Future: designing smart infrastructure for urban food security. Every team got an approved engineering project and had to explain it clearly and accurately to a non technical public audience. The job was to communicate the solution, not redesign it.' },
+      { h: 'What we did differently' },
+      { p: 'Our proposal was a community refrigeration unit to make food easier to get in Toronto. Instead of only presenting slides, we built a physical model so people could see the idea in front of them.' },
+      { h: 'Presentation day' },
+      { p: 'We presented on November 8, with up to 20 minutes to present and 5 minutes of questions from judges acting as members of the community.' },
+      { h: 'The result' },
+      { p: 'Second place again. My takeaway is that engineering is not only building solutions, it is also explaining them well enough that people understand why they matter.' },
     ],
   },
 ]
