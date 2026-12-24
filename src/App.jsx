@@ -164,6 +164,7 @@ const archive = [
       { p: 'Our proposal was a community refrigeration unit to make food easier to get in Toronto. Instead of only presenting slides, we built a physical model so people could see the idea in front of them.' },
       { h: 'The moment' },
       { p: 'We presented on November 8, with up to 20 minutes to present and 5 minutes of questions from judges acting as members of the community. We finished second, again.' },
+      { img: '/archive/mec-2026-stage.jpg', alt: 'The same group on stage during the MEC 2026 awards ceremony', caption: 'On stage at the awards ceremony' },
       { h: 'The takeaway' },
       { p: 'Engineering is not only building solutions. It is also explaining them well enough that people understand why they matter.' },
     ],
