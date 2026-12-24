@@ -150,9 +150,9 @@ const archive = [
     slug: 'mec-2026',
     title: 'running it back',
     when: "nov '26",
-    text: 'MEC: how an all nighter turned into a physical model and a second straight silver.',
+    text: 'how an all nighter turned into a physical model and a second straight silver at MEC.',
     body: [
-      { p: 'MEC: how an all nighter turned into a physical model and a second straight silver.' },
+      { p: 'how an all nighter turned into a physical model and a second straight silver at MEC.' },
       { img: '/archive/mec-2026.jpg?v=2', alt: 'Four people on stage, two of them holding second place plaques', caption: 'Second place in Communications, MEC 2026' },
       { h: 'The beginning' },
       { p: 'My first MEC was in 2024, in junior design. My team, Young Problem Solvers, built a hydraulic lift bridge, a website to document it and a CAD model.' },
