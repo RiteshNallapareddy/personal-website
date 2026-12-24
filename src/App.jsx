@@ -251,7 +251,7 @@ const archive = [
       { p: 'This year I came back as the FYA Lead. The job changed from showing up for events to helping plan them and leading the team that runs them, with ambassadors drawn from all nine engineering programs.' },
       { h: 'Better Than a GPS' },
       { p: 'Our biggest pre-orientation event was on July 10, run with MUES. The goal was simple: help incoming students learn the campus and make friends before classes start.' },
-      { p: 'Planning was finished a month ahead and we trained the ambassadors and Frosh leaders on the tour routes on June 29. I also reached out to engineering design teams to come and show students what they build.' },
+      { p: 'Planning was finished a month ahead and we trained the ambassadors on the tour routes on June 29. I also reached out to engineering design teams to come and show students what they build.' },
       { img: '/archive/fya-gps.jpg', alt: 'A full tiered classroom of incoming students', caption: 'A full room before the campus tours' },
       { p: 'About 170 incoming students joined us on a very hot day for presentations, guided campus tours, a scavenger hunt and tacos.' },
       { img: '/archive/fya-tour.jpg', alt: 'Ambassadors leading a group of students down the steps of the Student Learning Centre', caption: 'On the tour, outside the Student Learning Centre' },
