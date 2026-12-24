@@ -209,3 +209,7 @@ a.archive-row:hover h2 { text-decoration: underline; text-underline-offset: 3px;
 .entry-when { font-size: 12px; color: var(--muted); }
 .entry h3 { font-size: 16px; font-weight: 600; margin: 26px 0 0; }
 .entry p { font-size: 15px; line-height: 1.7; margin: 14px 0 0; }
+
+.entry figure { margin: 22px 0 0; }
+.entry img { display: block; width: 100%; height: auto; border-radius: 6px; }
+.entry figcaption { font-size: 12px; color: var(--muted); margin-top: 8px; }

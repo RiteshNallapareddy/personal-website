@@ -154,6 +154,7 @@ const archive = [
     text: 'Rhakesh Uthayakumar and I came back as VIP Communications and built a physical model of a community refrigeration unit for Toronto.',
     body: [
       { p: 'From an all nighter last year to a physical model this year.' },
+      { img: '/archive/mec-2026.jpg', alt: 'Four people on stage, two of them holding second place plaques', caption: 'Second place in Communications, MEC 2026' },
       { h: 'The beginning' },
       { p: 'Last year Rhakesh Uthayakumar and I formed VIP Communications for the Engineering Communication competition at MEC. We pulled an all nighter, put the presentation together in one go and finished second.' },
       { p: 'This year we came back to the same category with the same team name.' },
@@ -186,7 +187,17 @@ function Archive() {
         <a className="entry-back mono" href="#archive">← all entries</a>
         <h2>{entry.title}</h2>
         <span className="entry-when mono">{entry.when}</span>
-        {entry.body.map((b) => (b.h ? <h3 key={b.h}>{b.h}</h3> : <p key={b.p}>{b.p}</p>))}
+        {entry.body.map((b) => {
+          if (b.img) {
+            return (
+              <figure key={b.img}>
+                <img src={b.img} alt={b.alt} />
+                <figcaption className="mono">{b.caption}</figcaption>
+              </figure>
+            )
+          }
+          return b.h ? <h3 key={b.h}>{b.h}</h3> : <p key={b.p}>{b.p}</p>
+        })}
       </article>
     )
   }
