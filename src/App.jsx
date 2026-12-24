@@ -101,16 +101,15 @@ function Work() {
 
 function Experience() {
   return (
-    <div className="zig">
+    <div className="archive roles">
       {experience.map((e) => (
-        <article className="zig-row" key={e.role + e.period}>
-          <div className={e.photo ? 'zig-img photo' : 'zig-img'}>
-            {e.logo ? <img className={e.invert ? 'dark-invert' : undefined} src={e.logo} alt="" /> : <span className="zig-mark mono">{e.mark}</span>}
-          </div>
-          <div className="zig-text">
-            <div className="row-title small">{e.role}</div>
-            <div className="org">{e.org}</div>
-            {e.notes ? <ul className="zig-notes">{e.notes.map((n) => <li key={n}>{n}</li>)}</ul> : null}
+        <article className="archive-row role" key={e.role + e.period}>
+          <img className="role-shot" src={e.logo} alt="" />
+          <div className="role-text">
+            <h2>{e.role}</h2>
+            <div className="role-org">{e.at}</div>
+            <div className="role-meta">{e.period.replace(' to now', ' - Present').replace(' to ', ' - ')}</div>
+            <ul>{e.notes.map((n) => <li key={n}>{n}</li>)}</ul>
           </div>
         </article>
       ))}
