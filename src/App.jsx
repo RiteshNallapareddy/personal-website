@@ -109,7 +109,6 @@ function Experience() {
             <h2>{e.role}</h2>
             <div className="role-org">{e.at}</div>
             <div className="role-meta">{e.period.replace(' to now', ' - Present').replace(' to ', ' - ')}</div>
-            <div className="role-meta">Toronto, Ontario, Canada</div>
             <ul>{e.notes.map((n) => <li key={n}>{n}</li>)}</ul>
           </div>
         </article>

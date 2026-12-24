@@ -34,7 +34,7 @@ export const experience = [
     logo: fyaPhoto,
     photo: true,
     org: 'TMU First-Year Engineering Office (FYEO)',
-    at: 'first-year engineering office',
+    at: 'first-year engineering office (fyeo)',
     notes: ['Lead 38 upper-year ambassadors', 'Run pre-orientation programs', 'Academic Orientation keynote to 1,000+ students'],
   },
   {
@@ -43,7 +43,7 @@ export const experience = [
     logo: vpCorpsPhoto,
     photo: true,
     org: 'Metropolitan Undergraduate Engineering Society (MUES)',
-    at: 'metropolitan undergraduate engineering society',
+    at: 'metropolitan undergraduate engineering society (mues)',
     notes: ['Lead sponsorship strategy and outreach to 17+ companies', 'Built a 217-company prospect database'],
   },
   {
@@ -52,7 +52,7 @@ export const experience = [
     logo: esscoPhoto,
     photo: true,
     org: "Engineering Student Societies' Council of Ontario (ESSCO)",
-    at: 'engineering student societies\' council of ontario',
+    at: 'engineering student societies\' council of ontario (essco)',
     notes: ['Create platforms for engineering students'],
   },
   {
@@ -61,7 +61,7 @@ export const experience = [
     logo: olPhoto,
     photo: true,
     org: 'Metropolitan Undergraduate Engineering Society (MUES)',
-    at: 'metropolitan undergraduate engineering society',
+    at: 'metropolitan undergraduate engineering society (mues)',
     notes: ['Captain of House Pinocchio for Frosh 2026', 'Helped organize House Games', 'Logs Director for the same week'],
   },
 
