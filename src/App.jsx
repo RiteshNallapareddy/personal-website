@@ -73,7 +73,7 @@ const FloorPanel = () => (
 const menu = [
   { id: 'work', title: 'Projects', note: `${projects.length} projects` },
   { id: 'experience', title: 'Involvement', note: `${experience.length} roles` },
-  { id: 'archive', title: 'Archive', note: `${archive.length} entry` },
+  { id: 'archive', title: 'Archive', note: '1 entry' },
 ]
 
 function Work() {
@@ -145,21 +145,58 @@ function Writing() {
 }
 
 // Placeholder entries to try out the layout. Not real, do not merge as is.
+// Body text is a sample draft to try out the layout.
 const archive = [
-  { title: 'Second place at the Metropolitan Engineering Competition', when: "fall '25", text: 'Competed with Rhakesh Uthayakumar in VIP Communications, designing an AI powered ultrasonic filter that pushes microplastics out of water.' },
+  {
+    slug: 'mec-2025',
+    title: 'Second place at the Metropolitan Engineering Competition',
+    when: "fall '25",
+    text: 'Competed with Rhakesh Uthayakumar in VIP Communications, designing an AI powered ultrasonic filter that pushes microplastics out of water.',
+    body: [
+      { p: 'This is a sample draft to show how an entry reads. I went into the 20th Metropolitan Engineering Competition with my partner, Rhakesh Uthayakumar, in the VIP Communications category.' },
+      { h: 'The problem' },
+      { p: 'We looked at microplastic contamination in water. The particles are tiny, hard to see and hard to catch without clogging whatever is meant to catch them.' },
+      { h: 'What we designed' },
+      { p: 'Our idea used high frequency ultrasonic transducers to create acoustic fields in a water tank, pushing particles toward polyurethane cartridges that hold on to them. Sensors track how many particles there are, how big they are and how well the system removes them.' },
+      { p: 'An AI model reads that data to predict when a cartridge is full and to plan maintenance.' },
+      { h: 'Competition day' },
+      { p: 'We presented to the judges, took their questions and watched what other teams had built. We finished second.' },
+    ],
+  },
 ]
 
+const entryFromHash = () => archive.find((a) => window.location.hash === `#archive/${a.slug}`)
+
 function Archive() {
+  const [entry, setEntry] = useState(entryFromHash)
+
+  useEffect(() => {
+    const onHash = () => setEntry(entryFromHash())
+    window.addEventListener('hashchange', onHash)
+    return () => window.removeEventListener('hashchange', onHash)
+  }, [])
+
+  if (entry) {
+    return (
+      <article className="archive entry">
+        <a className="entry-back mono" href="#archive">← all entries</a>
+        <h2>{entry.title}</h2>
+        <span className="entry-when mono">{entry.when}</span>
+        {entry.body.map((b) => (b.h ? <h3 key={b.h}>{b.h}</h3> : <p key={b.p}>{b.p}</p>))}
+      </article>
+    )
+  }
+
   return (
     <div className="archive">
       {archive.map((a) => (
-        <article className="archive-row" key={a.title}>
+        <a className="archive-row" key={a.slug} href={`#archive/${a.slug}`}>
           <div className="archive-head">
             <h2>{a.title}</h2>
             <span className="mono">{a.when}</span>
           </div>
           <p>{a.text}</p>
-        </article>
+        </a>
       ))}
     </div>
   )
@@ -169,7 +206,7 @@ const panels = { work: Work, experience: Experience, skills: Skills, writing: Wr
 
 function App() {
   const fromHash = () => {
-    const h = window.location.hash.replace('#', '')
+    const h = window.location.hash.replace('#', '').split('/')[0]
     return menu.some((m) => m.id === h) ? h : null
   }
   const [open, setOpen] = useState(fromHash)
