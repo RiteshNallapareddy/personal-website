@@ -383,7 +383,7 @@ function App() {
           <a className="icon-link" href={links.email} aria-label="Email" title="Email"><Icon name="email" /></a>
           <a className="icon-link" href={links.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn" title="LinkedIn"><Icon name="linkedin" /></a>
           <a className="icon-link" href={links.github} target="_blank" rel="noreferrer" aria-label="GitHub" title="GitHub"><Icon name="github" /></a>
-          <span className="icon-link pending" role="img" aria-label="Links (coming soon)" title="Links"><Icon name="link" /></span>
+          <a className="icon-link" href="/links" aria-label="Links" title="Links"><Icon name="link" /></a>
         </nav>
       </header>
 

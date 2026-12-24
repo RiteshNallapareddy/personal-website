@@ -23,7 +23,6 @@ button { font: inherit; color: inherit; }
 .topbar-nav { margin-left: auto; display: flex; align-items: center; gap: 18px; }
 .icon-link { display: inline-flex; align-items: center; justify-content: center; padding: 4px; background: none; border: 0; cursor: pointer; color: var(--ink); }
 .icon-link:hover { color: var(--accent); }
-.icon-link.pending, .icon-link.pending:hover { cursor: default; color: var(--ink); }
 
 .label { font-family: var(--mono); font-size: 12px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); }
 .label.accent { color: var(--accent); }
