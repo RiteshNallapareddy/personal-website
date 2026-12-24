@@ -43,7 +43,7 @@ export const experience = [
     logo: vpCorpsPhoto,
     photo: true,
     org: 'Metropolitan Undergraduate Engineering Society (MUES)',
-    at: 'mues',
+    at: 'metropolitan undergraduate engineering society',
     notes: ['Lead sponsorship strategy and outreach to 17+ companies', 'Built a 217-company prospect database'],
   },
   {
@@ -52,7 +52,7 @@ export const experience = [
     logo: esscoPhoto,
     photo: true,
     org: "Engineering Student Societies' Council of Ontario (ESSCO)",
-    at: 'essco',
+    at: 'engineering student societies\' council of ontario',
     notes: ['Create platforms for engineering students'],
   },
   {
@@ -61,7 +61,7 @@ export const experience = [
     logo: olPhoto,
     photo: true,
     org: 'Metropolitan Undergraduate Engineering Society (MUES)',
-    at: 'mues',
+    at: 'metropolitan undergraduate engineering society',
     notes: ['Captain of House Pinocchio for Frosh 2026', 'Helped organize House Games', 'Logs Director for the same week'],
   },
 
