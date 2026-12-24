@@ -1,0 +1,10 @@
+body:has(.links-page) { background: #fff; }
+.links-page { max-width: 592px; margin: 0 auto; padding: 60px 16px 40px; text-align: center; }
+.links-photo { width: 120px; height: 120px; margin: 0 auto 22px; border-radius: 50%; background: #e5e7eb; border: 2px solid #d1d5db; }
+.links-page h1 { margin: 0 0 8px; font-size: 28px; font-weight: 500; color: #000; }
+.links-page p { margin: 0; font-size: 15px; line-height: 1.4; color: #4b5563; }
+.links-page hr { width: 200px; margin: 22px auto 18px; border: 0; border-top: 1px solid #e5e7eb; }
+.links-page ul { list-style: none; margin: 0; padding: 18px; border: 1px solid #e5e7eb; border-radius: 12px; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06); }
+.links-page li + li { margin-top: 11px; }
+.links-page a { display: flex; justify-content: center; align-items: center; gap: 10px; min-height: 53px; padding: 13px 15px; border: 1px solid #d1d5db; border-radius: 8px; color: #374151; font-size: 15px; font-weight: 500; text-decoration: none; overflow-wrap: anywhere; }
+.links-page a:hover, .links-page a:focus-visible { background: #f9fafb; border-color: #9ca3af; }
