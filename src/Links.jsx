@@ -23,6 +23,7 @@ const items = [
 
 export default function Links() {
   return (
+    <>
     <main className="links-page">
       <img className="links-photo" src="/links/avatar.jpg" alt="Ritesh Nallapareddy" width="132" height="132" />
       <h1>Ritesh Nallapareddy</h1>
@@ -36,7 +37,8 @@ export default function Links() {
           </li>
         ))}
       </ul>
-      <footer className="copyright">© {new Date().getFullYear()} Ritesh Nallapareddy</footer>
     </main>
+    <footer className="copyright">© {new Date().getFullYear()} Ritesh Nallapareddy</footer>
+    </>
   )
 }
