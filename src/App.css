@@ -194,8 +194,7 @@ button { font: inherit; color: inherit; }
 
 .archive { max-width: 640px; margin: 0 auto; }
 .view:has(.archive) .view-title { max-width: 640px; width: 100%; margin-left: auto; margin-right: auto; text-align: center; }
-.archive { width: 100%; }
-.archive-note { font-size: 12px; color: var(--muted); margin: 0; padding-bottom: 14px; text-align: center; border-bottom: 1px solid color-mix(in srgb, var(--ink) 12%, transparent); }
+.archive { width: 100%; border-top: 1px solid color-mix(in srgb, var(--ink) 12%, transparent); }
 .archive-row { padding: 14px 0; border-bottom: 1px solid color-mix(in srgb, var(--ink) 12%, transparent); }
 .archive-head { display: flex; justify-content: space-between; gap: 16px; align-items: baseline; }
 .archive-head h2 { font-size: 16px; font-weight: 500; margin: 0; }

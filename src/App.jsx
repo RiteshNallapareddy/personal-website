@@ -73,7 +73,7 @@ const FloorPanel = () => (
 const menu = [
   { id: 'work', title: 'Projects', note: `${projects.length} projects` },
   { id: 'experience', title: 'Involvement', note: `${experience.length} roles` },
-  { id: 'archive', title: 'Archive', note: 'sample' },
+  { id: 'archive', title: 'Archive', note: `${archive.length} entry` },
 ]
 
 function Work() {
@@ -146,16 +146,12 @@ function Writing() {
 
 // Placeholder entries to try out the layout. Not real, do not merge as is.
 const archive = [
-  { title: 'Sample entry: how card tapping works', when: "fall '26", text: 'Placeholder text describing what happens in the half second after you tap a card.' },
-  { title: 'Sample entry: what I learned building a finance tracker', when: "summer '26", text: 'Placeholder text about APIs, caching stock prices and things that broke.' },
-  { title: 'Sample entry: running pre orientation', when: "summer '26", text: 'Placeholder text about planning events for first year students.' },
-  { title: 'Sample entry: my first hackathon', when: "winter '26", text: 'Placeholder text about a weekend, a demo and very little sleep.' },
+  { title: 'Second place at the Metropolitan Engineering Competition', when: "fall '25", text: 'Competed with Rhakesh Uthayakumar in VIP Communications, designing an AI powered ultrasonic filter that pushes microplastics out of water.' },
 ]
 
 function Archive() {
   return (
     <div className="archive">
-      <p className="archive-note mono">sample content, for layout only</p>
       {archive.map((a) => (
         <article className="archive-row" key={a.title}>
           <div className="archive-head">
