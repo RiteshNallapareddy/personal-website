@@ -213,3 +213,11 @@ a.archive-row:hover h2 { text-decoration: underline; text-underline-offset: 3px;
 .entry figure { margin: 22px 0 0; }
 .entry img { display: block; width: 100%; height: auto; border-radius: 6px; }
 .entry figcaption { font-size: 12px; color: var(--muted); margin-top: 8px; }
+
+/* Phones: let the landing page scroll, keep cards on screen, give the back link a tap area */
+.grid { grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr)); }
+.entry-back { display: inline-block; padding: 6px 0; }
+@media (max-width: 899px) {
+  .page:has(.landing) { height: auto; min-height: 100vh; min-height: 100dvh; overflow: visible; }
+  .page:has(.landing) .landing { flex: 1 0 auto; padding-bottom: 24px; }
+}
