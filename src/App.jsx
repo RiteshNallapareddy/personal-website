@@ -240,7 +240,7 @@ const archive = [
   },
   {
     slug: 'fya-lead-summer-2026',
-    title: 'before day one',
+    title: 'my summer as fya lead',
     when: "aug '26",
     text: 'from first-year ambassador to fya lead: a summer spent getting incoming engineers ready for tmu.',
     body: [
