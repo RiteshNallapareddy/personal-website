@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import './App.css'
-import tmuLogo from './assets/mark-tmu.png'
+import tmuLogo from './assets/logo-tmu.png'
+import fyeoLogo from './assets/logo-fyeo.png'
 import muesLogo from './assets/logo-mues.png'
 import floorImg from './assets/floor-ink.png'
 import { projects, experience, skills, posts, links, highlights } from './data.js'
@@ -14,9 +15,9 @@ const Icon = ({ name }) => {
   return <svg {...p}><path d="M21 12.800A9 9 0 1 1 11.200 3a7 7 0 0 0 9.800 9.800z" /></svg>
 }
 
-const Org = ({ logo, href, children }) => (
+const Org = ({ logo, href, invert, children }) => (
   <a className="org-link" href={href} target="_blank" rel="noreferrer">
-    <img className="org-logo" src={logo} alt="" />{children}
+    <img className={invert ? 'org-logo dark-invert' : 'org-logo'} src={logo} alt="" />{children}
   </a>
 )
 
@@ -200,9 +201,9 @@ function App() {
               <div className="did-label">about me:</div>
             </div>
             <ul className="about mono">
-              <li>computer engineering student at <Org logo={tmuLogo} href="https://www.torontomu.ca/">toronto metropolitan university</Org></li>
-              <li>vp corporate relations @ <Org logo={muesLogo} href="https://mues.ca/">mues</Org></li>
-              <li>first year ambassador lead @ <Org logo={tmuLogo} href="https://www.torontomu.ca/first-year-engineering-office/">first-year engineering office</Org></li>
+              <li>software engineering student at <Org logo={tmuLogo} href="https://www.torontomu.ca/">toronto metropolitan university</Org></li>
+              <li>vp corporate relations for <Org logo={muesLogo} href="https://mues.ca/">mues</Org></li>
+              <li>first year ambassador lead at <Org logo={fyeoLogo} invert href="https://www.torontomu.ca/first-year-engineering-office/">first-year engineering office</Org></li>
             </ul>
             <div className="did mono">
               <div className="did-label">stuff i've done:</div>
@@ -220,6 +221,7 @@ function App() {
           <button key={t.title} className={(open || null) === t.id ? 'tab on' : 'tab'} onClick={() => (t.id ? show(t.id) : close())}>{t.title}</button>
         ))}
       </nav>
+      <footer className="copyright">© {new Date().getFullYear()} Ritesh Nallapareddy</footer>
     </div>
   )
 }

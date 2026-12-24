@@ -100,7 +100,7 @@ button { font: inherit; color: inherit; }
 .card-title { font-size: 15px; font-weight: 500; }
 .card-year { font-size: 12px; font-style: italic; color: var(--muted); }
 .card-desc { margin: 0; padding: 0 14px 14px; font-size: 13px; line-height: 1.5; color: var(--body); }
-.tabs { display: flex; justify-content: center; gap: 28px; padding: 14px 0 22px; }
+.tabs { display: flex; justify-content: center; gap: 28px; padding: 14px 0 10px; }
 .tab { background: none; border: 0; padding: 4px 2px 6px; font-size: 16px; color: var(--muted); cursor: pointer; border-bottom: 2px solid transparent; transition: color 0.15s ease, border-color 0.15s ease; }
 .tab:hover { color: var(--ink); }
 .tab.on { color: var(--ink); border-bottom-color: var(--ink); }
@@ -117,7 +117,7 @@ button { font: inherit; color: inherit; }
 .about-me + .about { text-transform: lowercase; }
 .org-link { white-space: nowrap; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; transition: text-decoration-color 0.2s, color 0.2s; }
 .org-link:hover { color: var(--ink); text-decoration-color: var(--ink); }
-.org-logo { display: inline-block; width: 1.05em; height: 1.05em; object-fit: contain; border-radius: 3px; margin: 0 0.28em 0 0.06em; vertical-align: -0.17em; }
+.org-logo { display: inline-block; height: 1.05em; width: auto; border-radius: 3px; margin: 0 0.28em 0 0.06em; vertical-align: -0.17em; }
 
 .about-me { margin-top: clamp(14px, 3vh, 26px); }
 .about-me .did-label { margin-bottom: 0; }
@@ -199,3 +199,5 @@ button { font: inherit; color: inherit; }
 @keyframes tape { to { transform: translateX(-100%); } }
 @keyframes flicker { 0% { opacity: 0.55; } 6% { opacity: 0; } 52% { opacity: 0.35; } 56% { opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .floor, .floor-tape span, .floor-flicker, .floor-person::after { animation: none; } }
+
+.copyright { padding-bottom: 14px; text-align: left; font-size: 12px; color: var(--muted); }
