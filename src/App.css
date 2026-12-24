@@ -203,16 +203,16 @@ a.archive-row:hover h2 { text-decoration: underline; text-underline-offset: 3px;
 .role:nth-child(even) { flex-direction: row-reverse; }
 .role-shot { flex: 0 0 46%; min-width: 0; width: 46%; height: 360px; object-fit: cover; object-position: 50% 55%; border-radius: 8px; }
 .role-text { flex: 1; min-width: 0; }
-.role .archive-head { flex-direction: column; gap: 6px; }
-.role .archive-head h2 { font-size: 24px; line-height: 1.25; }
-.role .archive-head span { font-size: 13px; }
-.role p { margin-top: 14px; font-size: 16px; }
-.role ul { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 8px; font-size: 16px; line-height: 1.55; color: var(--ink); }
+.role h2 { margin: 0; font-size: 26px; font-weight: 500; line-height: 1.25; letter-spacing: -0.02em; }
+.role-org { margin-top: 8px; font-size: 16px; color: var(--ink); }
+.role ul { margin: 18px 0 0; padding: 0; list-style: none; display: grid; gap: 10px; font-size: 16px; line-height: 1.55; color: var(--ink); }
+.role li { padding-left: 18px; text-indent: -18px; }
+.role li::before { content: '•'; display: inline-block; width: 18px; text-indent: 0; }
 @media (max-width: 899px) {
   .role, .role:nth-child(even) { flex-direction: column; align-items: stretch; gap: 16px; }
   .role-shot { flex: none; width: 100%; height: auto; aspect-ratio: 4 / 3; }
-  .role .archive-head h2 { font-size: 20px; }
-  .role p, .role ul { font-size: 15px; }
+  .role h2 { font-size: 21px; }
+  .role-org, .role ul { font-size: 15px; }
 }
 
 /* Phones: more breathing room on the landing page */
