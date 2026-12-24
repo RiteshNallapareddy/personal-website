@@ -145,35 +145,18 @@ function Writing() {
 }
 
 // Placeholder entries to try out the layout. Not real, do not merge as is.
-const archive = {
-  writing: [
-    { title: 'Sample post: how card tapping works', when: "fall '26", text: 'Placeholder text describing what happens in the half second after you tap a card.' },
-    { title: 'Sample post: what I learned building a finance tracker', when: "summer '26", text: 'Placeholder text about APIs, caching stock prices and things that broke.' },
-    { title: 'Sample post: running pre orientation', when: "summer '26", text: 'Placeholder text about planning events for first year students.' },
-    { title: 'Sample post: my first hackathon', when: "winter '26", text: 'Placeholder text about a weekend, a demo and very little sleep.' },
-  ],
-  reading: [
-    { title: 'Sample book one', when: "fall '26", text: 'Placeholder note on why it is worth reading.' },
-    { title: 'Sample book two', when: "summer '26", text: 'Placeholder note on one idea from it.' },
-    { title: 'Sample book three', when: "winter '26", text: 'Placeholder note.' },
-  ],
-  video: [
-    { title: 'Sample talk on payment systems', when: "fall '26", text: 'Placeholder note on the main takeaway.' },
-    { title: 'Sample interview with a founder', when: "summer '26", text: 'Placeholder note on the main takeaway.' },
-  ],
-}
+const archive = [
+  { title: 'Sample entry: how card tapping works', when: "fall '26", text: 'Placeholder text describing what happens in the half second after you tap a card.' },
+  { title: 'Sample entry: what I learned building a finance tracker', when: "summer '26", text: 'Placeholder text about APIs, caching stock prices and things that broke.' },
+  { title: 'Sample entry: running pre orientation', when: "summer '26", text: 'Placeholder text about planning events for first year students.' },
+  { title: 'Sample entry: my first hackathon', when: "winter '26", text: 'Placeholder text about a weekend, a demo and very little sleep.' },
+]
 
 function Archive() {
-  const [section, setSection] = useState('writing')
   return (
     <div className="archive">
       <p className="archive-note mono">sample content, for layout only</p>
-      <div className="archive-tabs mono">
-        {Object.keys(archive).map((k) => (
-          <button key={k} className={k === section ? 'on' : undefined} onClick={() => setSection(k)}>{k}</button>
-        ))}
-      </div>
-      {archive[section].map((a) => (
+      {archive.map((a) => (
         <article className="archive-row" key={a.title}>
           <div className="archive-head">
             <h2>{a.title}</h2>
