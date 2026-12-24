@@ -214,3 +214,22 @@ a.archive-row:hover h2 { text-decoration: underline; text-underline-offset: 3px;
   .role .archive-head h2 { font-size: 20px; }
   .role p, .role ul { font-size: 15px; }
 }
+
+/* Phones: more breathing room on the landing page */
+@media (max-width: 899px) {
+  .page:has(.landing) { padding: 0 28px; }
+  .landing .hero { padding-top: 20px; }
+  .landing .hero h1 { margin: 0; }
+  .landing .about-me { margin-top: 28px; }
+  .landing .about { gap: 16px; font-size: 13.5px; line-height: 1.75; }
+  .landing .about li { padding-left: 18px; text-indent: -18px; }
+  .landing .about-me + .about { margin-top: 14px; }
+  .landing .did:not(.about-me) { margin-top: 44px; }
+  .landing .did:not(.about-me) .did-label { margin-bottom: 14px; }
+  .page:has(.landing) .landing { padding-bottom: 48px; }
+  .page:has(.landing) .tabs { border-top: 1px solid var(--line); padding-top: 20px; }
+}
+@media (max-width: 359px) {
+  .page:has(.landing) { padding: 0 20px; }
+  .landing .about { font-size: 12.5px; }
+}
