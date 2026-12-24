@@ -9,15 +9,6 @@
   --chip: #efece3;
   --mono: 'JetBrains Mono', ui-monospace, monospace;
 }
-:root[data-theme='dark'] {
-  --bg: #0e0f11;
-  --ink: #f2f1ec;
-  --body: #b4b4ba;
-  --muted: #86868d;
-  --line: #26272b;
-  --accent: #7dd3fc;
-  --chip: #1c1d21;
-}
 body { background-color: var(--bg); color: var(--ink); transition: background-color 0.25s ease, color 0.25s ease; }
 
 .page { max-width: 1440px; margin: 0 auto; padding: 0 64px; height: 100vh; height: 100dvh; display: flex; flex-direction: column; overflow: hidden; }
@@ -32,7 +23,6 @@ button { font: inherit; color: inherit; }
 .topbar-nav { margin-left: auto; display: flex; align-items: center; gap: 18px; }
 .icon-link { display: inline-flex; align-items: center; justify-content: center; padding: 4px; background: none; border: 0; cursor: pointer; color: var(--ink); }
 .icon-link:hover { color: var(--accent); }
-.theme-toggle { margin-left: 6px; padding-left: 14px; border-left: 1px solid var(--line); border-radius: 0; }
 
 .label { font-family: var(--mono); font-size: 12px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); }
 .label.accent { color: var(--accent); }
@@ -124,7 +114,6 @@ button { font: inherit; color: inherit; }
 .about-me + .about { margin-top: clamp(8px, 1.6vh, 14px); }
 
 .chip-tile { display: inline-flex; align-items: center; }
-:root[data-theme='dark'] .dark-invert { filter: invert(1); }
 
 .did .about { text-transform: lowercase; }
 
@@ -193,7 +182,6 @@ button { font: inherit; color: inherit; }
   .floor-flicker:nth-of-type(3n) { animation-delay: -1.7s; }
   .floor-person { background: var(--bg); }
   .floor-person::after { content: ''; position: absolute; inset: 0; animation: bob var(--t) steps(1) infinite; }
-  :root[data-theme='dark'] .floor-stage > img, :root[data-theme='dark'] .floor-tape span, :root[data-theme='dark'] .floor-person::after { filter: invert(1); opacity: 0.6; }
 }
 @keyframes bob { 50% { background-position: calc((var(--dx) - var(--x)) * var(--s)) calc((var(--y) + var(--dy)) * var(--s) * -1); } }
 @keyframes tape { to { transform: translateX(-100%); } }
