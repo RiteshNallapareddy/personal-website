@@ -221,6 +221,7 @@ function App() {
           <button key={t.title} className={(open || null) === t.id ? 'tab on' : 'tab'} onClick={() => (t.id ? show(t.id) : close())}>{t.title}</button>
         ))}
       </nav>
+      <footer className="copyright">© Ritesh Nallapareddy</footer>
     </div>
   )
 }
