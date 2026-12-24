@@ -73,6 +73,7 @@ const FloorPanel = () => (
 const menu = [
   { id: 'work', title: 'Projects', note: `${projects.length} projects` },
   { id: 'experience', title: 'Involvement', note: `${experience.length} roles` },
+  { id: 'archive', title: 'Archive', note: '1 entry' },
 ]
 
 function Work() {
@@ -143,11 +144,90 @@ function Writing() {
   )
 }
 
-const panels = { work: Work, experience: Experience, skills: Skills, writing: Writing }
+// Draft entry for review before it goes live.
+const archive = [
+  {
+    slug: 'mec-2026',
+    title: 'Second place at MEC, two years in a row',
+    when: "fall '26",
+    text: 'Rhakesh Uthayakumar and I came back as VIP Communications and built a physical model of a community refrigeration unit for Toronto.',
+    body: [
+      { p: 'From an all nighter last year to a physical model this year.' },
+      { img: '/archive/mec-2026.jpg?v=2', alt: 'Four people on stage, two of them holding second place plaques', caption: 'Second place in Communications, MEC 2026' },
+      { h: 'The beginning' },
+      { p: 'My first MEC was in 2024, in junior design. My team, Young Problem Solvers, built a hydraulic lift bridge, a website to document it and a CAD model.' },
+      { p: 'A year later Rhakesh Uthayakumar and I tried something different. We formed VIP Communications, entered Engineering Communication with a system to filter microplastics out of water and pulled an all nighter putting it together in one go. We finished second.' },
+      { p: 'This year we came back to the same category with the same team name. Second place was a great result, and it also left one spot to chase.' },
+      { h: 'The challenge' },
+      { p: 'The theme was Feeding the Future, designing smart infrastructure for urban food security. Every team got the same approved project, the Toronto Community Food Access and Smart Distribution Network, and had to explain it to a non technical public audience.' },
+      { p: 'We were not allowed to redesign it. The budget, the timeline and the specs were fixed, so the only thing that could set a team apart was how clearly they told the story. That meant being honest about the limits too, like the fact that backup power keeps the monitoring running during an outage but not the cooling.' },
+      { h: 'The solution' },
+      { p: 'The network is a pilot of three refrigerated stations built at existing community facilities. Each one holds 500 L of fresh food at 2 to 5°C, logs its temperature every 5 minutes and alerts staff if it starts to warm up. It costs $450,000 to build and $75,000 a year to run.' },
+      { p: 'We turned that into a 15 slide story that starts with a simple problem, where you live decides what you eat, and only then gets into how the stations work.' },
+      { img: '/archive/mec-2026-slide.jpg', alt: 'Slide showing a cutaway drawing of a smart refrigerated station and its four main parts', caption: 'One of our slides, inside a station' },
+      { p: 'We also built a physical model of a station, so people could see the idea in front of them instead of only on a screen.' },
+      { h: 'The moment' },
+      { p: 'Our abstract and slides were due on Friday night, and on Sunday, November 8 we presented. We had up to 20 minutes, followed by 5 minutes of questions from judges playing members of the community.' },
+      { p: 'When the rankings came out, VIP Communications was second. Again.' },
+      { h: 'The takeaway' },
+      { p: 'Engineering is not only building solutions. It is explaining them well enough that the people they are for understand why they matter. Being technical is one half of it, and being understood is the other.' },
+      { p: 'Thank you to Rhakesh for being the best partner two years running, and to the MEC organizers, judges and volunteers for putting the weekend together.' },
+    ],
+  },
+]
+
+const entryFromHash = () => archive.find((a) => window.location.hash === `#archive/${a.slug}`)
+
+function Archive() {
+  const [entry, setEntry] = useState(entryFromHash)
+
+  useEffect(() => {
+    const onHash = () => setEntry(entryFromHash())
+    window.addEventListener('hashchange', onHash)
+    return () => window.removeEventListener('hashchange', onHash)
+  }, [])
+
+  if (entry) {
+    return (
+      <article className="archive entry">
+        <a className="entry-back mono" href="#archive">← all entries</a>
+        <h2>{entry.title}</h2>
+        <span className="entry-when mono">{entry.when}</span>
+        {entry.body.map((b) => {
+          if (b.img) {
+            return (
+              <figure key={b.img}>
+                <img src={b.img} alt={b.alt} />
+                <figcaption className="mono">{b.caption}</figcaption>
+              </figure>
+            )
+          }
+          return b.h ? <h3 key={b.h}>{b.h}</h3> : <p key={b.p}>{b.p}</p>
+        })}
+      </article>
+    )
+  }
+
+  return (
+    <div className="archive">
+      {archive.map((a) => (
+        <a className="archive-row" key={a.slug} href={`#archive/${a.slug}`}>
+          <div className="archive-head">
+            <h2>{a.title}</h2>
+            <span className="mono">{a.when}</span>
+          </div>
+          <p>{a.text}</p>
+        </a>
+      ))}
+    </div>
+  )
+}
+
+const panels = { work: Work, experience: Experience, skills: Skills, writing: Writing, archive: Archive }
 
 function App() {
   const fromHash = () => {
-    const h = window.location.hash.replace('#', '')
+    const h = window.location.hash.replace('#', '').split('/')[0]
     return menu.some((m) => m.id === h) ? h : null
   }
   const [open, setOpen] = useState(fromHash)
