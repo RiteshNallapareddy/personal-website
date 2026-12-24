@@ -144,7 +144,6 @@ function Writing() {
   )
 }
 
-// Placeholder entries to try out the layout. Not real, do not merge as is.
 // Draft entry for review before it goes live.
 const archive = [
   {
@@ -156,16 +155,23 @@ const archive = [
       { p: 'From an all nighter last year to a physical model this year.' },
       { img: '/archive/mec-2026.jpg?v=2', alt: 'Four people on stage, two of them holding second place plaques', caption: 'Second place in Communications, MEC 2026' },
       { h: 'The beginning' },
-      { p: 'Last year Rhakesh Uthayakumar and I formed VIP Communications for the Engineering Communication competition at MEC. We pulled an all nighter, put the presentation together in one go and finished second.' },
-      { p: 'This year we came back to the same category with the same team name.' },
+      { p: 'My first MEC was in 2024, in junior design. My team, Young Problem Solvers, built a hydraulic lift bridge, a website to document it and a CAD model.' },
+      { p: 'A year later Rhakesh Uthayakumar and I tried something different. We formed VIP Communications, entered Engineering Communication with a system to filter microplastics out of water and pulled an all nighter putting it together in one go. We finished second.' },
+      { p: 'This year we came back to the same category with the same team name. Second place was a great result, and it also left one spot to chase.' },
       { h: 'The challenge' },
-      { p: 'The theme was Feeding the Future, designing smart infrastructure for urban food security. Every team got an approved engineering project and had to explain it to a non technical public audience. The job was to communicate the solution, not redesign it.' },
+      { p: 'The theme was Feeding the Future, designing smart infrastructure for urban food security. Every team got the same approved project, the Toronto Community Food Access and Smart Distribution Network, and had to explain it to a non technical public audience.' },
+      { p: 'We were not allowed to redesign it. The budget, the timeline and the specs were fixed, so the only thing that could set a team apart was how clearly they told the story. That meant being honest about the limits too, like the fact that backup power keeps the monitoring running during an outage but not the cooling.' },
       { h: 'The solution' },
-      { p: 'Our proposal was a community refrigeration unit to make food easier to get in Toronto. Instead of only presenting slides, we built a physical model so people could see the idea in front of them.' },
+      { p: 'The network is a pilot of three refrigerated stations built at existing community facilities. Each one holds 500 L of fresh food at 2 to 5°C, logs its temperature every 5 minutes and alerts staff if it starts to warm up. It costs $450,000 to build and $75,000 a year to run.' },
+      { p: 'We turned that into a 15 slide story that starts with a simple problem, where you live decides what you eat, and only then gets into how the stations work.' },
+      { img: '/archive/mec-2026-slide.jpg', alt: 'Slide showing a cutaway drawing of a smart refrigerated station and its four main parts', caption: 'One of our slides, inside a station' },
+      { p: 'We also built a physical model of a station, so people could see the idea in front of them instead of only on a screen.' },
       { h: 'The moment' },
-      { p: 'We presented on November 8, with up to 20 minutes to present and 5 minutes of questions from judges acting as members of the community. We finished second, again.' },
+      { p: 'Our abstract and slides were due on Friday night, and on Sunday, November 8 we presented. We had up to 20 minutes, followed by 5 minutes of questions from judges playing members of the community.' },
+      { p: 'When the rankings came out, VIP Communications was second. Again.' },
       { h: 'The takeaway' },
-      { p: 'Engineering is not only building solutions. It is also explaining them well enough that people understand why they matter.' },
+      { p: 'Engineering is not only building solutions. It is explaining them well enough that the people they are for understand why they matter. Being technical is one half of it, and being understood is the other.' },
+      { p: 'Thank you to Rhakesh for being the best partner two years running, and to the MEC organizers, judges and volunteers for putting the weekend together.' },
     ],
   },
 ]
