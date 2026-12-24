@@ -183,4 +183,18 @@ button { font: inherit; color: inherit; }
   .floor-scene { height: calc(100% - var(--u) * 9); overflow: hidden; }
   .floor-scene img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%; image-rendering: pixelated; display: block; }
   :root[data-theme='dark'] .floor-scene img { filter: invert(1); opacity: 0.6; }
+
+  /* Animation: scrolling ticker tape and blinking board numbers.
+     --s is one floor-ink.png pixel; -43.6u is the object-fit crop on the left. */
+  .floor-scene { position: relative; --s: calc(var(--u) * 101 / 320); }
+  .floor-tape, .floor-flicker { position: absolute; left: calc(var(--x) * var(--s) - var(--u) * 43.6); top: calc(var(--y) * var(--s)); width: calc(var(--w) * var(--s)); height: calc(var(--h) * var(--s)); }
+  .floor-tape { --x: 184; --y: 101; --w: 206; --h: 11; display: flex; overflow: hidden; background: var(--bg); }
+  .floor-tape span { flex: 0 0 100%; background: var(--scene) calc(-184 * var(--s)) calc(-101 * var(--s)) / calc(574 * var(--s)) calc(320 * var(--s)) no-repeat; image-rendering: pixelated; animation: tape 16s steps(103) infinite; }
+  .floor-flicker { background: var(--bg); opacity: 0; animation: flicker 3.2s steps(1) infinite; }
+  .floor-flicker:nth-of-type(odd) { animation-duration: 4.3s; }
+  .floor-flicker:nth-of-type(3n) { animation-delay: -1.7s; }
+  :root[data-theme='dark'] .floor-tape span { filter: invert(1); opacity: 0.6; }
 }
+@keyframes tape { to { transform: translateX(-100%); } }
+@keyframes flicker { 0% { opacity: 0.55; } 6% { opacity: 0; } 52% { opacity: 0.35; } 56% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .floor, .floor-tape span, .floor-flicker { animation: none; } }

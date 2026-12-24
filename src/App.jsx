@@ -23,10 +23,19 @@ const Chip = ({ logo, href, invert, children }) => (
   </a>
 )
 
+// Ticker board cells that blink, as [x, y, width, height] in floor-ink.png pixels
+const flickers = [[224, 14, 16, 7], [320, 24, 29, 7], [158, 26, 52, 8], [224, 36, 16, 7], [320, 14, 29, 7]]
+
 const FloorPanel = () => (
   <aside className="floor" aria-hidden="true">
     <div className="floor-bar" style={{ '--title': `url(${floorTitle})` }} />
-    <div className="floor-scene"><img src={floorImg} alt="" /></div>
+    <div className="floor-scene" style={{ '--scene': `url(${floorImg})` }}>
+      <img src={floorImg} alt="" />
+      <span className="floor-tape"><span /><span /></span>
+      {flickers.map(([x, y, w, h]) => (
+        <span className="floor-flicker" key={`${x}-${y}`} style={{ '--x': x, '--y': y, '--w': w, '--h': h }} />
+      ))}
+    </div>
   </aside>
 )
 
