@@ -4,7 +4,6 @@ import tmuLogo from './assets/logo-tmu.png'
 import muesLogo from './assets/logo-mues.png'
 import fyeoLogo from './assets/logo-fyeo.png'
 import floorImg from './assets/floor-ink.png'
-import floorTitle from './assets/floor-title.png'
 import { projects, experience, skills, posts, links, highlights } from './data.js'
 
 const Icon = ({ name }) => {
@@ -28,7 +27,6 @@ const flickers = [[224, 14, 16, 7], [320, 24, 29, 7], [158, 26, 52, 8], [224, 36
 
 const FloorPanel = () => (
   <aside className="floor" aria-hidden="true">
-    <div className="floor-bar" style={{ '--title': `url(${floorTitle})` }} />
     <div className="floor-scene" style={{ '--scene': `url(${floorImg})` }}>
       <img src={floorImg} alt="" />
       <span className="floor-tape"><span /><span /></span>
