@@ -1,8 +1,7 @@
 import { useEffect, useState } from 'react'
 import './App.css'
-import tmuLogo from './assets/logo-tmu.png'
+import tmuLogo from './assets/mark-tmu.png'
 import muesLogo from './assets/logo-mues.png'
-import fyeoLogo from './assets/logo-fyeo.png'
 import floorImg from './assets/floor-ink.png'
 import { projects, experience, skills, posts, links, highlights } from './data.js'
 
@@ -15,12 +14,41 @@ const Icon = ({ name }) => {
   return <svg {...p}><path d="M21 12.800A9 9 0 1 1 11.200 3a7 7 0 0 0 9.800 9.800z" /></svg>
 }
 
-const Chip = ({ logo, href, invert, children }) => (
-  <a className="chip" href={href} target="_blank" rel="noreferrer">
-    {children}
-    <span className="chip-tile"><img className={invert ? "chip-logo dark-invert" : "chip-logo"} src={logo} alt="" /></span>
+const Org = ({ logo, href, children }) => (
+  <a className="org-link" href={href} target="_blank" rel="noreferrer">
+    <img className="org-logo" src={logo} alt="" />{children}
   </a>
 )
+
+// People on the floor, as [x, y, width, height, dx, dy, seconds] in floor-ink.png pixels
+const people = [
+  [174, 246, 15, 26, 0, 2, 0.9],
+  [213, 252, 15, 26, 2, 0, 1.6],
+  [249, 256, 15, 32, 0, 2, 1.2],
+  [307, 260, 14, 30, -2, 0, 1.8],
+  [322, 262, 14, 30, 0, 2, 1.0],
+  [373, 250, 16, 28, 2, 0, 1.4],
+  [398, 262, 18, 26, 0, 2, 1.1],
+  [150, 270, 18, 28, 0, 1, 0.8],
+  [196, 196, 16, 18, 0, 1, 0.7],
+  [233, 196, 16, 18, 0, 1, 1.3],
+  [340, 198, 16, 22, 0, 2, 0.9],
+  [368, 196, 14, 22, 0, 1, 1.5],
+  [231, 222, 14, 24, 2, 0, 2.0],
+  [302, 224, 14, 24, 0, 2, 1.3],
+  [182, 176, 14, 18, 0, 1, 1.0],
+  [264, 130, 14, 22, 0, 1, 0.8],
+  [284, 132, 14, 20, 1, 0, 1.7],
+  [352, 224, 16, 20, 0, 1, 0.75],
+  [390, 186, 14, 20, 0, 1, 1.15],
+  [160, 220, 14, 22, 1, 0, 1.9],
+  [128, 248, 16, 28, 0, 2, 1.05],
+  [110, 262, 16, 28, 2, 0, 1.55],
+  [58, 270, 18, 28, 0, 2, 0.95],
+  [434, 268, 16, 30, 0, 2, 1.25],
+  [462, 246, 16, 26, 2, 0, 1.7],
+  [508, 286, 18, 26, 0, 2, 0.85],
+]
 
 // Ticker board cells that blink, as [x, y, width, height] in floor-ink.png pixels
 const flickers = [[224, 14, 16, 7], [320, 24, 29, 7], [158, 26, 52, 8], [224, 36, 16, 7], [320, 14, 29, 7]]
@@ -30,6 +58,9 @@ const FloorPanel = () => (
     <div className="floor-scene" style={{ '--scene': `url(${floorImg})` }}>
       <img src={floorImg} alt="" />
       <span className="floor-tape"><span /><span /></span>
+      {people.map(([x, y, w, h, dx, dy, t]) => (
+        <span className="floor-person" key={`${x}-${y}`} style={{ '--x': x, '--y': y, '--w': w, '--h': h, '--dx': dx, '--dy': dy, '--t': `${t}s` }} />
+      ))}
       {flickers.map(([x, y, w, h]) => (
         <span className="floor-flicker" key={`${x}-${y}`} style={{ '--x': x, '--y': y, '--w': w, '--h': h }} />
       ))}
@@ -167,9 +198,9 @@ function App() {
               <div className="did-label">about me:</div>
             </div>
             <ul className="about mono">
-              <li>computer engineering student at <Chip logo={tmuLogo} href="https://www.torontomu.ca/">TMU</Chip></li>
-              <li>vp corporate relations @ <Chip logo={muesLogo} href="https://mues.ca/">MUES</Chip></li>
-              <li>first year ambassador lead @ <Chip logo={fyeoLogo} invert href="https://www.torontomu.ca/first-year-engineering-office/">FYEO</Chip></li>
+              <li>computer engineering student at <Org logo={tmuLogo} href="https://www.torontomu.ca/">tmu</Org></li>
+              <li>vp corporate relations @ <Org logo={muesLogo} href="https://mues.ca/">mues</Org></li>
+              <li>first year ambassador lead @ <Org logo={tmuLogo} href="https://www.torontomu.ca/first-year-engineering-office/">fyeo</Org></li>
             </ul>
             <div className="did mono">
               <div className="did-label">stuff i've done:</div>
