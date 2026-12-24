@@ -196,14 +196,21 @@ a.archive-row:hover h2 { text-decoration: underline; text-underline-offset: 3px;
   .page:has(.landing) .landing { flex: 1 0 auto; padding-bottom: 24px; }
 }
 
-/* Involvement: same column and rows as the archive */
-.roles { text-transform: lowercase; }
-.role { display: flex; gap: 18px; align-items: flex-start; padding: 18px 0; }
-.role-shot { flex: none; width: 132px; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 55%; border-radius: 6px; }
+/* Involvement: large alternating photos with the archive's type and dividers */
+.archive.roles { max-width: 1100px; text-transform: lowercase; }
+.view:has(.roles) .view-title { max-width: 1100px; }
+.role { display: flex; gap: 40px; align-items: center; padding: 24px 0; }
+.role:nth-child(even) { flex-direction: row-reverse; }
+.role-shot { flex: 0 0 46%; min-width: 0; width: 46%; height: 360px; object-fit: cover; object-position: 50% 55%; border-radius: 8px; }
 .role-text { flex: 1; min-width: 0; }
-.role ul { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 3px; font-size: 14px; line-height: 1.5; color: var(--body); }
-@media (max-width: 599px) {
-  .role { gap: 12px; }
-  .role-shot { width: 72px; aspect-ratio: 1; }
-  .role .archive-head { flex-direction: column; gap: 2px; }
+.role .archive-head { flex-direction: column; gap: 6px; }
+.role .archive-head h2 { font-size: 24px; line-height: 1.25; }
+.role .archive-head span { font-size: 13px; }
+.role p { margin-top: 14px; font-size: 16px; }
+.role ul { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 8px; font-size: 16px; line-height: 1.55; color: var(--ink); }
+@media (max-width: 899px) {
+  .role, .role:nth-child(even) { flex-direction: column; align-items: stretch; gap: 16px; }
+  .role-shot { flex: none; width: 100%; height: auto; aspect-ratio: 4 / 3; }
+  .role .archive-head h2 { font-size: 20px; }
+  .role p, .role ul { font-size: 15px; }
 }
