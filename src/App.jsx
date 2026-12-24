@@ -202,8 +202,8 @@ function App() {
             </div>
             <ul className="about mono">
               <li>computer engineering student at <Org logo={tmuLogo} href="https://www.torontomu.ca/">toronto metropolitan university</Org></li>
-              <li>vp corporate relations @ <Org logo={muesLogo} href="https://mues.ca/">mues</Org></li>
-              <li>first year ambassador lead @ <Org logo={fyeoLogo} invert href="https://www.torontomu.ca/first-year-engineering-office/">first-year engineering office</Org></li>
+              <li>vp corporate relations for <Org logo={muesLogo} href="https://mues.ca/">mues</Org></li>
+              <li>first year ambassador lead at <Org logo={fyeoLogo} invert href="https://www.torontomu.ca/first-year-engineering-office/">first-year engineering office</Org></li>
             </ul>
             <div className="did mono">
               <div className="did-label">stuff i've done:</div>
