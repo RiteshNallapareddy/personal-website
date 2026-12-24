@@ -56,14 +56,16 @@ const flickers = [[224, 14, 16, 7], [320, 24, 29, 7], [158, 26, 52, 8], [224, 36
 const FloorPanel = () => (
   <aside className="floor" aria-hidden="true">
     <div className="floor-scene" style={{ '--scene': `url(${floorImg})` }}>
-      <img src={floorImg} alt="" />
-      <span className="floor-tape"><span /><span /></span>
-      {people.map(([x, y, w, h, dx, dy, t]) => (
-        <span className="floor-person" key={`${x}-${y}`} style={{ '--x': x, '--y': y, '--w': w, '--h': h, '--dx': dx, '--dy': dy, '--t': `${t}s` }} />
-      ))}
-      {flickers.map(([x, y, w, h]) => (
-        <span className="floor-flicker" key={`${x}-${y}`} style={{ '--x': x, '--y': y, '--w': w, '--h': h }} />
-      ))}
+      <div className="floor-stage">
+        <img src={floorImg} alt="" />
+        <span className="floor-tape"><span /><span /></span>
+        {people.map(([x, y, w, h, dx, dy, t]) => (
+          <span className="floor-person" key={`${x}-${y}`} style={{ '--x': x, '--y': y, '--w': w, '--h': h, '--dx': dx, '--dy': dy, '--t': `${t}s` }} />
+        ))}
+        {flickers.map(([x, y, w, h]) => (
+          <span className="floor-flicker" key={`${x}-${y}`} style={{ '--x': x, '--y': y, '--w': w, '--h': h }} />
+        ))}
+      </div>
     </div>
   </aside>
 )

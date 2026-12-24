@@ -166,31 +166,35 @@ button { font: inherit; color: inherit; }
   .zig-row { padding: 20px 0; }
 }
 
-/* Landing: one centred column with the trading floor under the text */
-.landing { display: flex; flex-direction: column; align-items: center; justify-content: safe center; gap: 24px; overflow-y: auto; }
-.hero, .floor { width: 100%; max-width: 760px; flex: none; }
-.hero h1 { margin: 0; font-size: clamp(32px, 7vh, 52px); }
-.about-me { margin-top: clamp(10px, 2vh, 20px); }
-.about { font-size: 13.5px; gap: clamp(4px, 0.8vh, 8px); }
-.did { margin-top: clamp(14px, 2.6vh, 28px); }
-.did-label { font-size: 13.5px; margin-bottom: 8px; }
-.topbar { width: 100%; max-width: 760px; margin: 0 auto; }
+/* Pixel trading floor panel (right side of the landing page) */
+.floor { display: none; }
+@media (min-width: 1240px) {
+  .landing { grid-template-columns: minmax(0, 1fr) auto; gap: 48px; }
+  .landing .hero h1 { font-size: clamp(36px, min(6.2vw, 11vh), 104px); }
+  .floor {
+    --pw: min(384px, calc((100dvh - 250px) * 0.857));
+    --u: calc(var(--pw) / 96);
+    display: block; width: var(--pw); aspect-ratio: 96 / 103;
+    border: var(--u) solid var(--ink); background: var(--bg);
+    animation: rise 0.8s ease-out 0.15s both;
+  }
+  .floor-scene { height: 100%; overflow: hidden; }
 
-/* The 574 / 320 ratio is the size of floor-ink.png; --s is one of its pixels */
-.floor { max-width: min(760px, max(480px, (100dvh - 530px) * 1.794)); border: 3px solid var(--ink); background: var(--bg); animation: rise 0.8s ease-out 0.15s both; }
-.floor-scene { position: relative; container-type: inline-size; overflow: hidden; }
-.floor-scene > img { display: block; width: 100%; height: auto; image-rendering: pixelated; }
-.floor-tape, .floor-flicker, .floor-person { --s: calc(100cqw / 574); position: absolute; left: calc(var(--x) * var(--s)); top: calc(var(--y) * var(--s)); width: calc(var(--w) * var(--s)); height: calc(var(--h) * var(--s)); }
-.floor-tape { --x: 184; --y: 101; --w: 206; --h: 11; display: flex; overflow: hidden; background: var(--bg); }
-.floor-tape span, .floor-person::after { background: var(--scene) calc(var(--x) * var(--s) * -1) calc(var(--y) * var(--s) * -1) / 100cqw auto no-repeat; image-rendering: pixelated; }
-.floor-tape span { flex: 0 0 100%; --x: 184; --y: 101; animation: tape 16s steps(103) infinite; }
-.floor-flicker { background: var(--bg); opacity: 0; animation: flicker 3.2s steps(1) infinite; }
-.floor-flicker:nth-of-type(odd) { animation-duration: 4.3s; }
-.floor-flicker:nth-of-type(3n) { animation-delay: -1.7s; }
-.floor-person { background: var(--bg); }
-.floor-person::after { content: ''; position: absolute; inset: 0; animation: bob var(--t) steps(1) infinite; }
-:root[data-theme='dark'] .floor-scene > img, :root[data-theme='dark'] .floor-tape span, :root[data-theme='dark'] .floor-person::after { filter: invert(1); opacity: 0.6; }
-@media (max-width: 899px) { .hero h1 { font-size: clamp(30px, 8.5vw, 48px); } .landing { justify-content: flex-start; padding-bottom: 8px; } }
+  /* The stage is the whole of floor-ink.png (574 x 320), cropped to the panel's middle */
+  .floor-scene { position: relative; }
+  .floor-stage { position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: calc(var(--u) * 101 * 574 / 320); container-type: inline-size; }
+  .floor-stage > img { display: block; width: 100%; height: auto; image-rendering: pixelated; }
+  .floor-tape, .floor-flicker, .floor-person { --s: calc(100cqw / 574); position: absolute; left: calc(var(--x) * var(--s)); top: calc(var(--y) * var(--s)); width: calc(var(--w) * var(--s)); height: calc(var(--h) * var(--s)); }
+  .floor-tape { --x: 184; --y: 101; --w: 206; --h: 11; display: flex; overflow: hidden; background: var(--bg); }
+  .floor-tape span, .floor-person::after { background: var(--scene) calc(var(--x) * var(--s) * -1) calc(var(--y) * var(--s) * -1) / 100cqw auto no-repeat; image-rendering: pixelated; }
+  .floor-tape span { flex: 0 0 100%; --x: 184; --y: 101; animation: tape 16s steps(103) infinite; }
+  .floor-flicker { background: var(--bg); opacity: 0; animation: flicker 3.2s steps(1) infinite; }
+  .floor-flicker:nth-of-type(odd) { animation-duration: 4.3s; }
+  .floor-flicker:nth-of-type(3n) { animation-delay: -1.7s; }
+  .floor-person { background: var(--bg); }
+  .floor-person::after { content: ''; position: absolute; inset: 0; animation: bob var(--t) steps(1) infinite; }
+  :root[data-theme='dark'] .floor-stage > img, :root[data-theme='dark'] .floor-tape span, :root[data-theme='dark'] .floor-person::after { filter: invert(1); opacity: 0.6; }
+}
 @keyframes bob { 50% { background-position: calc((var(--dx) - var(--x)) * var(--s)) calc((var(--y) + var(--dy)) * var(--s) * -1); } }
 @keyframes tape { to { transform: translateX(-100%); } }
 @keyframes flicker { 0% { opacity: 0.55; } 6% { opacity: 0; } 52% { opacity: 0.35; } 56% { opacity: 0; } }
