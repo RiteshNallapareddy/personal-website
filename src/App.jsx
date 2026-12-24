@@ -148,11 +148,11 @@ function Writing() {
 const archive = [
   {
     slug: 'mec-2026',
-    title: 'second place at mec, two years in a row',
+    title: 'we came back for first',
     when: "fall '26",
-    text: 'rhakesh uthayakumar and i came back as vip communications and built a physical model of a community refrigeration unit for toronto.',
+    text: 'a year after an all nighter got us second, we came back with a physical model of a community fridge. same plaque, better story.',
     body: [
-      { p: 'from an all nighter last year to a physical model this year.' },
+      { p: 'a year after an all nighter got us second, we came back with a physical model of a community fridge. same plaque, better story.' },
       { img: '/archive/mec-2026.jpg?v=2', alt: 'Four people on stage, two of them holding second place plaques', caption: 'Second place in Communications, MEC 2026' },
       { h: 'The beginning' },
       { p: 'My first MEC was in 2024, in junior design. My team, Young Problem Solvers, built a hydraulic lift bridge, a website to document it and a CAD model.' },
