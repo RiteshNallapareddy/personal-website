@@ -53,7 +53,7 @@ export const experience = [
     notes: ['Create platforms for engineering students'],
   },
   {
-    period: 'May 2025 to now',
+    period: 'Jul 2026 to Sep 2026',
     role: 'Frosh Captain',
     logo: olPhoto,
     photo: true,
