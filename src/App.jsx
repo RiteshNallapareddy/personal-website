@@ -106,7 +106,8 @@ function Experience() {
         <article className="archive-row role" key={e.role + e.period}>
           <img className="role-shot" src={e.logo} alt="" />
           <div className="role-text">
-            <h2>{e.role} - {e.at}</h2>
+            <h2>{e.role}</h2>
+            <strong className="role-org">{e.at}</strong>
             <ul>{e.notes.map((n) => <li key={n}>{n}</li>)}</ul>
           </div>
         </article>
