@@ -35,7 +35,7 @@ export const experience = [
     photo: true,
     org: 'TMU First-Year Engineering Office (FYEO)',
     at: 'first-year engineering office (fyeo)',
-    notes: ['Lead 38 upper-year ambassadors', 'Run pre-orientation programs', 'Academic Orientation keynote to 1,000+ students'],
+    notes: ['Lead the First-Year Ambassador team', 'Run pre-orientation programs like EngTech and EngSports', 'Host the Staff Spotlight interview series', 'Help plan the FYEO co-op conference'],
   },
   {
     period: 'May 2026 to now',
@@ -44,7 +44,7 @@ export const experience = [
     photo: true,
     org: 'Metropolitan Undergraduate Engineering Society (MUES)',
     at: 'metropolitan undergraduate engineering society (mues)',
-    notes: ['Lead sponsorship strategy and outreach to 17+ companies', 'Built a 217-company prospect database'],
+    notes: ['Lead sponsorship outreach and build industry partnerships', 'Run Corps Congress, a monthly sponsorship meeting for student groups', 'Create sponsorship resources and templates for student groups'],
   },
   {
     period: 'May 2026 to now',
@@ -62,7 +62,7 @@ export const experience = [
     photo: true,
     org: 'Metropolitan Undergraduate Engineering Society (MUES)',
     at: 'metropolitan undergraduate engineering society (mues)',
-    notes: ['Captain of House Pinocchio for Frosh 2026', 'Helped organize House Games', 'Logs Director for the same week'],
+    notes: ['Captain of House Pinocchio for Frosh 2026', 'Led a team of 18 leaders', 'Helped organize House Games', 'Logs Director for the same week'],
   },
 
 ]
@@ -93,8 +93,9 @@ export const links = {
 }
 
 export const highlights = [
-  'delivered the Academic Orientation keynote to 1,000+ first-year students',
-  'built a 217-company sponsor prospect database and led outreach to 17+ companies at MUES',
-  'lead 38 upper-year ambassadors as First Year Ambassador Lead',
-  'built a full-stack finance tracker with 10 REST API endpoints and live stock P&L',
+  "mc'd and delivered the keynote at academic orientation",
+  'built pathfinder, a course and team recommender, with the first-year engineering office',
+  'took second place in engineering communication at mec two years running',
+  'ran the niagara falls marathon',
+  'lead sponsorship and industry partnerships for mues',
 ]
