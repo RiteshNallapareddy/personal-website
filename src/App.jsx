@@ -3,6 +3,8 @@ import './App.css'
 import tmuLogo from './assets/logo-tmu.png'
 import muesLogo from './assets/logo-mues.png'
 import fyeoLogo from './assets/logo-fyeo.png'
+import floorImg from './assets/floor-ink.png'
+import floorTitle from './assets/floor-title.png'
 import { projects, experience, skills, posts, links, highlights } from './data.js'
 
 const Icon = ({ name }) => {
@@ -19,6 +21,13 @@ const Chip = ({ logo, href, invert, children }) => (
     {children}
     <span className="chip-tile"><img className={invert ? "chip-logo dark-invert" : "chip-logo"} src={logo} alt="" /></span>
   </a>
+)
+
+const FloorPanel = () => (
+  <aside className="floor" aria-hidden="true">
+    <div className="floor-bar" style={{ '--title': `url(${floorTitle})` }} />
+    <div className="floor-scene"><img src={floorImg} alt="" /></div>
+  </aside>
 )
 
 const menu = [
@@ -162,6 +171,7 @@ function App() {
               </ul>
             </div>
           </section>
+          <FloorPanel />
         </main>
       )}
 
