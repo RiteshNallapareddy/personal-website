@@ -147,6 +147,33 @@ function Writing() {
 // Draft entry for review before it goes live.
 const archive = [
   {
+    slug: 'pathfinder-2026',
+    title: 'pathfinder',
+    when: "nov '26",
+    text: 'building a course and team recommender with the first-year engineering office.',
+    body: [
+      { p: 'building a course and team recommender with the first-year engineering office.' },
+      { img: '/archive/pathfinder-home.jpg', alt: 'The Pathfinder home page asking what you are looking for, with options for liberal studies electives or design teams and student groups', caption: 'The home page' },
+      { h: 'Where it came from' },
+      { p: 'As FYA Lead I work with first-year students, and two questions matter to all of them: which liberal studies elective to take and where to get involved. The answers exist, but they are spread across long calendar lists and web pages.' },
+      { p: 'So I built Pathfinder with the First-Year Engineering Office. You pick a few things you are interested in and it returns the courses, design teams and student groups that fit.' },
+      { h: 'The rules I set' },
+      { p: 'Before writing code in August I wrote down how it should behave. Recommendations come from real course content and not just titles, every match is explained and missing information gets flagged instead of guessed.' },
+      { img: '/archive/pathfinder-interests.jpg', alt: 'The interest picker with topics such as World History and History of Science and Tech', caption: 'Pick up to three interests' },
+      { h: 'What it does' },
+      { p: 'The elective side covers 121 Table A courses from the 2026 to 2027 calendar. It shows your top matches, why they matched and notes such as when a course is usually meant for upper years.' },
+      { img: '/archive/pathfinder-matches.jpg', alt: 'A results page showing History of Science and Technology as the top match', caption: 'Every match says why it is there' },
+      { p: 'The second side covers 53 design teams, student groups and student government bodies across the faculty. You can add your program to bring groups in your discipline forward.' },
+      { img: '/archive/pathfinder-groups.jpg', alt: 'The optional program selection step listing engineering programs', caption: 'The teams and groups path' },
+      { p: 'It is built with Next.js, React and TypeScript and runs on Vercel.' },
+      { h: 'Launch' },
+      { p: 'It launched on November 29, ahead of winter enrolment, with a post on the First-Year Engineering Office Instagram. The office now has the code in its own GitHub account so it can keep running after me.' },
+      { h: 'The takeaway' },
+      { p: 'The hard part was not the matching. It was getting the information right and being honest where it was missing, because a recommendation only helps if a student can trust it.' },
+      { p: 'Thank you to the First-Year Engineering Office for backing the idea and helping get it in front of students.' },
+    ],
+  },
+  {
     slug: 'mec-2026',
     title: 'running it back',
     when: "nov '26",
