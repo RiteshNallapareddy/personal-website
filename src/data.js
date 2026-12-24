@@ -62,7 +62,7 @@ export const experience = [
     photo: true,
     org: 'Metropolitan Undergraduate Engineering Society (MUES)',
     at: 'metropolitan undergraduate engineering society (mues)',
-    notes: ['Captain of House Pinocchio for Frosh 2026', 'Helped organize House Games', 'Logs Director for the same week'],
+    notes: ['Captain of House Pinocchio for Frosh 2026', 'Led a team of 18 leaders', 'Helped organize House Games', 'Logs Director for the same week'],
   },
 
 ]
